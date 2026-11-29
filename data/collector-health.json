@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T20:01:49.918323+00:00",
+  "generated_at": "2026-11-29T02:06:28.549858+00:00",
   "official_sources_configured": 21,
   "official_sources_ok": 20,
   "official_sources_failed": 1,
   "independent_sources_configured": 59,
-  "independent_sources_failed": 5,
+  "independent_sources_failed": 7,
   "media_sources_configured": 94,
   "media_sources_active_7d": 40,
-  "media_items_7d": 149,
+  "media_items_7d": 148,
   "media_sources_failed": 0,
   "people_configured": 86,
   "people_active_7d": 4,
@@ -48,6 +48,18 @@
       "source_id": "wargamer-tcg",
       "source": "Wargamer",
       "url": "wargamer.com",
+      "error": "slice(None, 3, None)"
+    },
+    {
+      "source_id": "tcg-rumors",
+      "source": "TCG Rumors",
+      "url": "tcgrumors.com",
+      "error": "slice(None, 3, None)"
+    },
+    {
+      "source_id": "bmj-tcg",
+      "source": "BMJ TCG",
+      "url": "bmjtcg.com.br",
       "error": "slice(None, 3, None)"
     },
     {
