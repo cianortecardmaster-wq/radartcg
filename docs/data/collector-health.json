@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T11:17:45.748581+00:00",
+  "generated_at": "2026-12-10T03:02:13.180715+00:00",
   "official_sources_configured": 21,
   "official_sources_ok": 20,
   "official_sources_failed": 1,
   "independent_sources_configured": 59,
-  "independent_sources_failed": 6,
+  "independent_sources_failed": 5,
   "media_sources_configured": 94,
   "media_sources_active_7d": 38,
-  "media_items_7d": 180,
+  "media_items_7d": 170,
   "media_sources_failed": 0,
   "people_configured": 86,
   "people_active_7d": 5,
-  "people_items_7d": 17,
+  "people_items_7d": 16,
   "people_sources_failed": 32,
   "errors": [
     {
@@ -42,12 +42,6 @@
       "source_id": "icv2",
       "source": "ICv2",
       "url": "icv2.com",
-      "error": "slice(None, 3, None)"
-    },
-    {
-      "source_id": "wargamer-tcg",
-      "source": "Wargamer",
-      "url": "wargamer.com",
       "error": "slice(None, 3, None)"
     },
     {
