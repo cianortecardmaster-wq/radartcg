@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T15:28:27.903775+00:00",
+  "generated_at": "2026-12-16T08:34:26.513315+00:00",
   "official_sources_configured": 21,
   "official_sources_ok": 20,
   "official_sources_failed": 1,
   "independent_sources_configured": 59,
-  "independent_sources_failed": 6,
+  "independent_sources_failed": 7,
   "media_sources_configured": 94,
-  "media_sources_active_7d": 40,
-  "media_items_7d": 183,
+  "media_sources_active_7d": 39,
+  "media_items_7d": 173,
   "media_sources_failed": 0,
   "people_configured": 86,
   "people_active_7d": 5,
@@ -30,6 +30,12 @@
       "source_id": "tcgplayer-content",
       "source": "TCGplayer Content",
       "url": "tcgplayer.com",
+      "error": "slice(None, 3, None)"
+    },
+    {
+      "source_id": "card-gamer",
+      "source": "Card Gamer",
+      "url": "cardgamer.com",
       "error": "slice(None, 3, None)"
     },
     {
