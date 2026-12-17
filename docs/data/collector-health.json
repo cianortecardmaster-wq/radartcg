@@ -1,31 +1,19 @@
 {
-  "generated_at": "2026-12-16T19:30:44.669797+00:00",
+  "generated_at": "2026-12-17T01:51:16.978210+00:00",
   "official_sources_configured": 21,
-  "official_sources_ok": 20,
-  "official_sources_failed": 1,
+  "official_sources_ok": 21,
+  "official_sources_failed": 0,
   "independent_sources_configured": 59,
-  "independent_sources_failed": 8,
+  "independent_sources_failed": 7,
   "media_sources_configured": 94,
   "media_sources_active_7d": 40,
-  "media_items_7d": 174,
+  "media_items_7d": 176,
   "media_sources_failed": 0,
   "people_configured": 86,
   "people_active_7d": 5,
-  "people_items_7d": 15,
+  "people_items_7d": 14,
   "people_sources_failed": 32,
   "errors": [
-    {
-      "source_id": "fab-global",
-      "source": "Flesh and Blood Official",
-      "url": "https://fabtcg.com/en/articles/",
-      "error": "403 Client Error: Forbidden for url: https://fabtcg.com/en/articles/"
-    },
-    {
-      "source_id": "fab-insights",
-      "source": "FaB Insights",
-      "url": "https://www.fabinsights.net/",
-      "error": "HTTPSConnectionPool(host='www.fabinsights.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fabinsights.net', port=443) at 0x742129bd45c0>, 'Connection to www.fabinsights.net timed out. (connect timeout=20)'))"
-    },
     {
       "source_id": "rathe-adventures",
       "source": "The Rathe Adventures / FaB PvE",
