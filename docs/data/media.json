@@ -1,12 +1,155 @@
 {
-  "generated_at": "2026-12-17T17:54:31.575717+00:00",
+  "generated_at": "2026-12-17T22:00:20.191978+00:00",
   "window_days": 7,
   "count": 94,
   "active_count": 39,
-  "content_count": 171,
+  "content_count": 170,
   "content_ready": true,
   "errors_count": 0,
   "sources": [
+    {
+      "name": "MaldHound",
+      "platform": "youtube",
+      "language": "en",
+      "game_id": "magic",
+      "focus": [
+        "Commander",
+        "humor",
+        "memes",
+        "comunidade"
+      ],
+      "url": "https://www.youtube.com/results?search_query=MaldHound+MTG",
+      "id": "c432eee2b1b51916",
+      "recent_items": [
+        {
+          "id": "86c40bddefe5084ead1c",
+          "title": "The Secret to Pillowfort",
+          "url": "https://www.youtube.com/shorts/-wM2FkLLgZw",
+          "published_at": "2026-12-17T21:10:39+00:00",
+          "image_url": "https://i2.ytimg.com/vi/-wM2FkLLgZw/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": ""
+        },
+        {
+          "id": "92d60663eaf01d61b267",
+          "title": "Stop Being Cute",
+          "url": "https://www.youtube.com/shorts/kVsdTYLRqDc",
+          "published_at": "2026-12-16T00:04:40+00:00",
+          "image_url": "https://i4.ytimg.com/vi/kVsdTYLRqDc/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": ""
+        },
+        {
+          "id": "78a2ca98a94e51b1a1e6",
+          "title": "First Thoughts on New Brackets",
+          "url": "https://www.youtube.com/shorts/qwpYIwEGWg4",
+          "published_at": "2026-12-14T21:48:19+00:00",
+          "image_url": "https://i2.ytimg.com/vi/qwpYIwEGWg4/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": ""
+        },
+        {
+          "id": "e3dd307f74ee5c43203b",
+          "title": "Free Yourself From The Shackles of Green",
+          "url": "https://www.youtube.com/shorts/1lHCHbuX7Y0",
+          "published_at": "2026-12-14T02:04:40+00:00",
+          "image_url": "https://i2.ytimg.com/vi/1lHCHbuX7Y0/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": ""
+        },
+        {
+          "id": "f5618db74b8654db39d4",
+          "title": "I’m Warren Buffet Basically",
+          "url": "https://www.youtube.com/shorts/f1Z5T_sbr8M",
+          "published_at": "2026-12-13T01:55:39+00:00",
+          "image_url": "https://i3.ytimg.com/vi/f1Z5T_sbr8M/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": ""
+        },
+        {
+          "id": "ddf5445646a8cffe5c2d",
+          "title": "Ayli, Eternal Pilgrim Review",
+          "url": "https://www.youtube.com/shorts/D-wj5bddqfI",
+          "published_at": "2026-12-12T02:13:51+00:00",
+          "image_url": "https://i1.ytimg.com/vi/D-wj5bddqfI/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": "#mtg #mtgcommander #magicthegatheringcommunity"
+        },
+        {
+          "id": "6a1cbaecf5a672035996",
+          "title": "I CANNOT understand these players",
+          "url": "https://www.youtube.com/shorts/90RzQ14Kh4U",
+          "published_at": "2026-12-11T22:04:30+00:00",
+          "image_url": "https://i2.ytimg.com/vi/90RzQ14Kh4U/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": ""
+        },
+        {
+          "id": "0c7f68a2ff75057f42c2",
+          "title": "Green Player Luck",
+          "url": "https://www.youtube.com/shorts/vdEAjOiHTzU",
+          "published_at": "2026-12-11T05:20:27+00:00",
+          "image_url": "https://i3.ytimg.com/vi/vdEAjOiHTzU/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "MaldHound",
+          "excerpt": ""
+        }
+      ],
+      "last_checked_at": "2026-12-17T22:00:11.970551+00:00",
+      "resolved_url": "https://www.youtube.com/channel/UCZfLLRbcus7Fm0STiCz0AfQ",
+      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZfLLRbcus7Fm0STiCz0AfQ",
+      "resolved_channel_id": "UCZfLLRbcus7Fm0STiCz0AfQ",
+      "recent_count": 8,
+      "latest_published_at": "2026-12-17T21:10:39+00:00"
+    },
+    {
+      "name": "The Spike Feeders",
+      "platform": "youtube",
+      "language": "en",
+      "game_id": "magic",
+      "focus": [
+        "Commander",
+        "cEDH",
+        "gameplay",
+        "comunidade"
+      ],
+      "url": "https://www.youtube.com/results?search_query=The+Spike+Feeders+MTG",
+      "id": "20e030dce3d60bb7",
+      "recent_items": [
+        {
+          "id": "204c3f17af1bc6cb2325",
+          "title": "Commanders we're EXCITED about | Massimo VS Grizzlegom VS Tana/Silas VS Kuroki",
+          "url": "https://www.youtube.com/watch?v=G9lovEuyf4I",
+          "published_at": "2026-12-17T20:00:18+00:00",
+          "image_url": "https://i4.ytimg.com/vi/G9lovEuyf4I/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "The Spike Feeders",
+          "excerpt": "Check out Gamegenic's line of OFFICIALLY LICENSED Reality Fracture accessories https://www.gamegenic.com/magic-the-gathering/reality-fracture/ SELL YOUR CARDS to Star City Games and get a 30% store credit bonus! Sell Your Cards: https://bit.ly/sellyourcardstsf?aff=15 SCG Minneapolis: https://scgcon.starcitygames.com/event/scg-con-minneapolis-2027/aff=15 Spik"
+        }
+      ],
+      "last_checked_at": "2026-12-17T22:00:10.606671+00:00",
+      "resolved_url": "https://www.youtube.com/channel/UCGh7-4mDFssqhu_UpOwRzIA",
+      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGh7-4mDFssqhu_UpOwRzIA",
+      "resolved_channel_id": "UCGh7-4mDFssqhu_UpOwRzIA",
+      "recent_count": 1,
+      "latest_published_at": "2026-12-17T20:00:18+00:00"
+    },
     {
       "name": "NumotTheNummy",
       "platform": "youtube",
@@ -20,6 +163,17 @@
       "url": "https://www.youtube.com/results?search_query=NumotTheNummy+MTG",
       "id": "bd6a7ea63319c48f",
       "recent_items": [
+        {
+          "id": "c56e42a3dbcbc0ac7281",
+          "title": "Powered Cube Stream | December 17, 2026",
+          "url": "https://www.youtube.com/watch?v=ioCjtq_q9cc",
+          "published_at": "2026-12-17T19:59:12+00:00",
+          "image_url": "https://i2.ytimg.com/vi/ioCjtq_q9cc/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "NumotTheNummy",
+          "excerpt": "Thanks for watching! ✅ Subscribe: https://www.youtube.com/c/NumotTheNummyYT?sub_confirmation=1 ☑️ Join the Nummy Sub Club to unlock exclusive perks: https://www.youtube.com/channel/UCLzE7jLdn7dqxK-0OdXeuaw/join ---------------------------------------------------------------- • Twitch: https://www.twitch.tv/numotthenummy • Twitter: https://www.twitter.com/num"
+        },
         {
           "id": "38b0220031cd31a786f1",
           "title": "Powered Cube Stream | December 17, 2026",
@@ -107,25 +261,308 @@
           "content_platform": "youtube",
           "author": "NumotTheNummy",
           "excerpt": "Thanks for watching! ✅ Subscribe: https://www.youtube.com/c/NumotTheNummyYT?sub_confirmation=1 ☑️ Join the Nummy Sub Club to unlock exclusive perks: https://www.youtube.com/channel/UCLzE7jLdn7dqxK-0OdXeuaw/join ---------------------------------------------------------------- • Twitch: https://www.twitch.tv/numotthenummy • Twitter: https://www.twitter.com/num"
-        },
-        {
-          "id": "c7990561bed746b2f9e7",
-          "title": "The Quickest Quick Draft | Star Trek Premier Draft | MTG Arena",
-          "url": "https://www.youtube.com/watch?v=4qIigFXcb9c",
-          "published_at": "2026-12-10T22:00:00+00:00",
-          "image_url": "https://i1.ytimg.com/vi/4qIigFXcb9c/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "NumotTheNummy",
-          "excerpt": "Thanks for watching! ✅ Subscribe: https://www.youtube.com/c/NumotTheNummyYT?sub_confirmation=1 ☑️ Join the Nummy Sub Club to unlock exclusive perks: https://www.youtube.com/channel/UCLzE7jLdn7dqxK-0OdXeuaw/join ---------------------------------------------------------------- • Twitch: https://www.twitch.tv/numotthenummy • Twitter: https://www.twitter.com/num"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:23.411877+00:00",
+      "last_checked_at": "2026-12-17T22:00:11.341799+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCLzE7jLdn7dqxK-0OdXeuaw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLzE7jLdn7dqxK-0OdXeuaw",
       "resolved_channel_id": "UCLzE7jLdn7dqxK-0OdXeuaw",
       "recent_count": 9,
-      "latest_published_at": "2026-12-17T17:51:24+00:00"
+      "latest_published_at": "2026-12-17T19:59:12+00:00"
+    },
+    {
+      "name": "The Command Zone",
+      "platform": "youtube",
+      "language": "en",
+      "game_id": "magic",
+      "focus": [
+        "Commander",
+        "gameplay",
+        "deck tech",
+        "comunidade"
+      ],
+      "url": "https://www.youtube.com/results?search_query=The+Command+Zone+MTG",
+      "id": "a39c0c40bc7afe58",
+      "recent_items": [
+        {
+          "id": "72cb4774cce713440a4a",
+          "title": "MTG in 2026 - Year in Review | The Command Zone 781 | Magic: The Gathering MTG Commander EDH",
+          "url": "https://www.youtube.com/watch?v=mduS5QzC7Hs",
+          "published_at": "2026-12-17T19:00:35+00:00",
+          "image_url": "https://i2.ytimg.com/vi/mduS5QzC7Hs/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "The Command Zone",
+          "excerpt": "Support the show and become a Patron! Be a part of our community, receive awesome rewards, and more :) http://www.patreon.com/commandzone ---------- Show Notes: With the most major releases in Magic’s history, 2026 was its biggest year EVER! But the last 365 days were also marred with supply issues, Secret Lair debacles, emergency bans, and more. This episod"
+        },
+        {
+          "id": "54783ea2ff6bd7979351",
+          "title": "Does this solve EVERY Commander deck problem?",
+          "url": "https://www.youtube.com/shorts/Dw8p_E_FBRU",
+          "published_at": "2026-12-16T18:00:34+00:00",
+          "image_url": "https://i1.ytimg.com/vi/Dw8p_E_FBRU/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "The Command Zone",
+          "excerpt": "Do you run enough card draw in your deck? JLK thinks this is the most important solution to bad deck building! #commander #magicthegathering #gameknights"
+        },
+        {
+          "id": "7a7a236425c6c6ad7abd",
+          "title": "MAJOR Commander Unban and Bracket Changes | The Command Zone 780 | Magic: The Gathering MTG EDH",
+          "url": "https://www.youtube.com/watch?v=vC-d5-xRQ5M",
+          "published_at": "2026-12-14T19:00:37+00:00",
+          "image_url": "https://i3.ytimg.com/vi/vC-d5-xRQ5M/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "The Command Zone",
+          "excerpt": "Support the show and become a Patron! Be a part of our community, receive awesome rewards, and more :) http://www.patreon.com/commandzone ---------- Show Notes: New Unbans! New Brackets! What’s changed and what does it mean for Commander? The new Banned & Restricted Update is here, so don’t miss our breakdown of all today’s announcements as we lay out how Wi"
+        }
+      ],
+      "last_checked_at": "2026-12-17T22:00:08.368640+00:00",
+      "resolved_url": "https://www.youtube.com/channel/UCLsiaNUb42gRAP7ewbJ0ecQ",
+      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ",
+      "resolved_channel_id": "UCLsiaNUb42gRAP7ewbJ0ecQ",
+      "recent_count": 3,
+      "latest_published_at": "2026-12-17T19:00:35+00:00"
+    },
+    {
+      "name": "Lupinefiasco / Daily FaB",
+      "platform": "youtube",
+      "language": "en",
+      "game_id": "flesh-and-blood",
+      "focus": [
+        "gameplay",
+        "matchups",
+        "decks"
+      ],
+      "url": "https://www.youtube.com/results?search_query=Lupinefiasco+Daily+FaB",
+      "id": "6c2ac7bc558d73b8",
+      "recent_items": [
+        {
+          "id": "dc21c0ada143a86ef441",
+          "title": "Why is Levia the BDIF? | Flesh and Blood",
+          "url": "https://www.youtube.com/shorts/NKkorf1NqV8",
+          "published_at": "2026-12-17T18:09:59+00:00",
+          "image_url": "https://i3.ytimg.com/vi/NKkorf1NqV8/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Journals: https://codexjournals.com/glliwk (Use code Lupine10 at checkout) Patreon: https://patre"
+        },
+        {
+          "id": "9e76842b021a758cd76f",
+          "title": "2000 IQ Play | Flesh and Blood",
+          "url": "https://www.youtube.com/shorts/M1ck8tTA8dI",
+          "published_at": "2026-12-16T19:15:21+00:00",
+          "image_url": "https://i2.ytimg.com/vi/M1ck8tTA8dI/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Journals: https://codexjournals.com/glliwk (Use code Lupine10 at checkout) Patreon: https://patre"
+        },
+        {
+          "id": "2eac6b49352023abc652",
+          "title": "Playing the BDIF with Tegan Flesh and Bad | Levia | Flesh and Blood | CC | Usurp the Shadow Throne",
+          "url": "https://www.youtube.com/watch?v=-T2EqPG4eVo",
+          "published_at": "2026-12-15T18:44:29+00:00",
+          "image_url": "https://i2.ytimg.com/vi/-T2EqPG4eVo/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 17, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jo"
+        },
+        {
+          "id": "0ab8be00f43a0a4f7b63",
+          "title": "Daily FaB #369 | Jarl vs. Gravy | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
+          "url": "https://www.youtube.com/watch?v=gd6yC1DaZJ8",
+          "published_at": "2026-12-15T15:00:10+00:00",
+          "image_url": "https://i4.ytimg.com/vi/gd6yC1DaZJ8/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 3, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jou"
+        },
+        {
+          "id": "4a10b7ac5a7272374885",
+          "title": "Adapting Huntsman Post-Wakefield | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
+          "url": "https://www.youtube.com/watch?v=fbwLEagdZAM",
+          "published_at": "2026-12-15T12:37:44+00:00",
+          "image_url": "https://i3.ytimg.com/vi/fbwLEagdZAM/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 14, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jo"
+        },
+        {
+          "id": "941c580c6bd641730d31",
+          "title": "Blocking is Evil | Flesh and Blood",
+          "url": "https://www.youtube.com/shorts/vC4Yh--G5yk",
+          "published_at": "2026-12-14T01:53:56+00:00",
+          "image_url": "https://i3.ytimg.com/vi/vC4Yh--G5yk/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Journals: https://codexjournals.com/glliwk (Use code Lupine10 at checkout) Patreon: https://patre"
+        },
+        {
+          "id": "77d47f4d2dd355cd7448",
+          "title": "Put on a Clinic with Dr. Mortimer | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
+          "url": "https://www.youtube.com/watch?v=m0O1C_Jp16g",
+          "published_at": "2026-12-12T13:13:54+00:00",
+          "image_url": "https://i2.ytimg.com/vi/m0O1C_Jp16g/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 11, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jo"
+        },
+        {
+          "id": "c9b503f1afa5c19ebf82",
+          "title": "Can Jarl Beat Levia and Viserai? | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
+          "url": "https://www.youtube.com/watch?v=3QntS1nYqD0",
+          "published_at": "2026-12-11T13:01:39+00:00",
+          "image_url": "https://i4.ytimg.com/vi/3QntS1nYqD0/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Lupinefiasco",
+          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 10, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Shop Codex Journals: https://codexjournals.com/glliwk Use code Lupine10 at checkout Free Support! Bluesky: https://bsky.app/profile/lupinefia"
+        }
+      ],
+      "last_checked_at": "2026-12-17T21:59:51.443609+00:00",
+      "resolved_url": "https://www.youtube.com/channel/UCUn1ebI9uZFSRPAnPVLJgqQ",
+      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUn1ebI9uZFSRPAnPVLJgqQ",
+      "resolved_channel_id": "UCUn1ebI9uZFSRPAnPVLJgqQ",
+      "recent_count": 8,
+      "latest_published_at": "2026-12-17T18:09:59+00:00"
+    },
+    {
+      "name": "Thistle Tavern",
+      "platform": "youtube",
+      "language": "en",
+      "game_id": "flesh-and-blood",
+      "focus": [
+        "produtos",
+        "mercado"
+      ],
+      "url": "https://www.youtube.com/results?search_query=Thistle+Tavern+Flesh+and+Blood",
+      "id": "cdbed991ed310538",
+      "recent_items": [
+        {
+          "id": "c84e388d187ea5706e40",
+          "title": "Zecora Full Art Foil Out of Fantasy Wonderland?! 🦓✨ MLP TCG Pack Rip #shorts",
+          "url": "https://www.youtube.com/shorts/i5mbH7zwfNw",
+          "published_at": "2026-12-17T18:00:21+00:00",
+          "image_url": "https://i2.ytimg.com/vi/i5mbH7zwfNw/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Pinkie Pie, Twilight Sparkle… and then THIS foil Zecora full art 😱🦓 My Little Pony TCG Fantasy Wonderland pack rip. Is Zecora underrated? Drop your thoughts 👇 Follow for pack rips, TCG reveals, reviews and unboxings every week 🔥 Subscribe so you never miss a hit! #mlptcg #mylittlepony #mlp #kayoumlp #fantasywonderland #mlppulls #tcgreveal #shorts"
+        },
+        {
+          "id": "6116d177c9aa57e14574",
+          "title": "Carousel Boutique Full Art From the NEW English MLP Card Game ✨ #mlptcg #shorts",
+          "url": "https://www.youtube.com/shorts/Ndv8bpcj_CA",
+          "published_at": "2026-12-16T18:48:58+00:00",
+          "image_url": "https://i3.ytimg.com/vi/Ndv8bpcj_CA/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Ripping the brand new English My Little Pony Card Game and Carousel Boutique comes out looking like a fairytale 🏰✨ Fantasy Wonderland Booster Pack 01 never disappoints! Would you play it or frame it? 👇 Follow for pack rips, TCG reveals, reviews and unboxings every week 🔥 Subscribe so you never miss a hit! #mlptcg #mylittlepony #kayou #fantasywonderland #mlpc"
+        },
+        {
+          "id": "9b3ce80b1b7a331120ad",
+          "title": "The English MLP TCG is finally in the UK 😱🦄",
+          "url": "https://www.youtube.com/shorts/PMnN0cKrAm4",
+          "published_at": "2026-12-15T14:10:14+00:00",
+          "image_url": "https://i1.ytimg.com/vi/PMnN0cKrAm4/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Everypony, it's HERE in the UK!! 🦄✨ Cracking a My Little Pony Card Game Fantasy Wonderland booster box and the bonus promo pack gave us THIS full-art Rarity (PR06) 😭💜 20 packs. 100 cards. 191 possibilities. Which pony are you chasing? Drop your best pony below 👇 Fantasy Wonderland packs and boxes are in stock now at thistletavern.com 🛒 #mlptcg #mylittlepony "
+        },
+        {
+          "id": "480faaec71a4957a32db",
+          "title": "Crystal Rose Sona Showcase Pull! 😍 Riftbound TCG Vendetta #RiftboundTCG #shorts",
+          "url": "https://www.youtube.com/shorts/5W5-W3qBaKE",
+          "published_at": "2026-12-13T17:00:34+00:00",
+          "image_url": "https://i2.ytimg.com/vi/5W5-W3qBaKE/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Just look at the texture on this **Sona, Harmonious Showcase (VEN-SP2)** featuring the stunning **Crystal Rose Sona** artwork! ✨ Pulled straight from **Riftbound: Vendetta** — it looks even better in person. 😍 👇 Hit SUBSCRIBE for more Riftbound: League of Legends TCG pack openings, Showcase hits, and big pulls from Thistle Tavern Cards! 🛒 Shop Riftbound TCG "
+        },
+        {
+          "id": "d031cb3875cb1771610d",
+          "title": "Riftbound TCG Promo Runes Showcase 👀 Which Colour Wins? #Riftbound #shorts",
+          "url": "https://www.youtube.com/shorts/p0-luIA4-4Y",
+          "published_at": "2026-12-13T08:00:21+00:00",
+          "image_url": "https://i1.ytimg.com/vi/p0-luIA4-4Y/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Just look at the shine on these **Riftbound TCG Full-Art Foil Promo Runes**! ✨ From Fury, Calm, Mind, and Body all the way to a full set of those stunning purple **Chaos Runes** — they look unreal in person. 😍 👇 Hit SUBSCRIBE for more Riftbound: League of Legends TCG openings, rare promos, and pack pulls from Thistle Tavern Cards! 🛒 Shop Riftbound TCG at Thi"
+        },
+        {
+          "id": "58108991843959aafe18",
+          "title": "Illusionist Players Are Gonna LOVE This Pull! 😍 Marvel Spears of Surreality #FABWakefield #shorts",
+          "url": "https://www.youtube.com/shorts/24eMjcIzXQI",
+          "published_at": "2026-12-12T20:45:04+00:00",
+          "image_url": "https://i3.ytimg.com/vi/24eMjcIzXQI/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Illusionist fans, look at that Cold Foil shine! ✨ We cracked another Flesh and Blood Tournament Pack live at Calling: Wakefield and pulled **Marvel Spears of Surreality (Red, TNP016)** — absolute fire artwork! 🔥 👇 Hit SUBSCRIBE for more Calling: Wakefield pack rips, Marvel pulls, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come say hi "
+        },
+        {
+          "id": "0f8f35c8f7f652367585",
+          "title": "Guardian Mains Look Away! 🛡️ Marvel Staunch Response Pull at Calling Wakefield #FABWakefield #shorts",
+          "url": "https://www.youtube.com/shorts/CUZLPO3rpec",
+          "published_at": "2026-12-12T19:45:00+00:00",
+          "image_url": "https://i4.ytimg.com/vi/CUZLPO3rpec/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Guardian players, this one's for you! 🛡️✨ We cracked another Flesh and Blood Tournament Pack live at Calling: Wakefield and hit this gorgeous Cold Foil **Marvel Staunch Response (Blue, TNP021)**! 👇 Hit SUBSCRIBE for more Calling: Wakefield pack rips, Marvel pulls, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come say hi to Thistle Taver"
+        },
+        {
+          "id": "e6639c075229db38300f",
+          "title": "Cold Foil Marvel Shred Straight From a Tournament Pack 😍 #FABWakefield #shorts",
+          "url": "https://www.youtube.com/shorts/_Rqw4lDu03Q",
+          "published_at": "2026-12-12T18:45:28+00:00",
+          "image_url": "https://i4.ytimg.com/vi/_Rqw4lDu03Q/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "Back-to-back heat at Calling: Wakefield! 🔥 We cracked another Flesh and Blood Tournament Pack and pulled this stunning **Marvel Shred (Blue, TNP015)** — an absolute banger for Assassin players! 🗡️✨ 👇 Hit SUBSCRIBE for more Calling: Wakefield pack rips, Marvel pulls, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come find Thistle Tavern C"
+        },
+        {
+          "id": "bd60910f7b8a35a4f815",
+          "title": "MARVEL PULL at Calling Wakefield! 🤯 Emeritus Scolding Tournament Pack #FABWakefield #shorts",
+          "url": "https://www.youtube.com/shorts/Km_SUTQpW-k",
+          "published_at": "2026-12-12T17:45:47+00:00",
+          "image_url": "https://i4.ytimg.com/vi/Km_SUTQpW-k/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "We cracked a Flesh and Blood Tournament Pack live at Calling: Wakefield and hit this gorgeous **Marvel Emeritus Scolding (Yellow, TNP008)** — and yes, it's Silver Age legal! 🔥✨ 👇 Hit SUBSCRIBE for more Calling: Wakefield pulls, pack openings, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come say hi to Thistle Tavern Cards right at the f"
+        },
+        {
+          "id": "420e2a3975907bd5f553",
+          "title": "Calling Wakefield Booth Tour! Gold Foils, Marvels & Signed Cards 🔥 #FABWakefield #shorts",
+          "url": "https://www.youtube.com/shorts/HdvK1rGa6Ew",
+          "published_at": "2026-12-11T09:18:06+00:00",
+          "image_url": "https://i1.ytimg.com/vi/HdvK1rGa6Ew/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Thistle Tavern",
+          "excerpt": "We're LIVE at Calling: Wakefield all weekend, right at the front entrance of WX Wakefield! 🔥 Come say hi to the Thistle Tavern Cards team, check out our brand new buy and sell kiosks, and hunt for your next grail. 👇 Hit SUBSCRIBE for more Flesh and Blood TCG pack openings, Calling vlogs, and big pulls from the UK's friendliest local game store! What we've br"
+        }
+      ],
+      "last_checked_at": "2026-12-17T21:59:58.897776+00:00",
+      "resolved_url": "https://www.youtube.com/channel/UC2B7t-qyrRDr296rr4MMbJQ",
+      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2B7t-qyrRDr296rr4MMbJQ",
+      "resolved_channel_id": "UC2B7t-qyrRDr296rr4MMbJQ",
+      "recent_count": 10,
+      "latest_published_at": "2026-12-17T18:00:21+00:00"
     },
     {
       "name": "Tolarian Community College",
@@ -196,24 +633,13 @@
           "content_platform": "youtube",
           "author": "Tolarian Community College",
           "excerpt": "Thank you Helix Sleep for sponsoring! Visit https://helixsleep.com/tolarian to take advantage of their Weekend FLash Sale and save 25% off sitewide!! Final Conclusion: Reality Fracture: https://youtu.be/VWzzTX6o0Ac Final Conclusion: The Hobbit: https://youtu.be/qtZ0wYGOJfA Final Conclusion: Marvel Super Heroes: https://youtu.be/BU23BLDV1EU Looking for the be"
-        },
-        {
-          "id": "7a6c16ac8f6de97d98d0",
-          "title": "Magic: The Gathering players have been arguing about this forever...",
-          "url": "https://www.youtube.com/shorts/pGvdPp1QXn8",
-          "published_at": "2026-12-10T19:09:40+00:00",
-          "image_url": "https://i1.ytimg.com/vi/pGvdPp1QXn8/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Tolarian Community College",
-          "excerpt": "Should Commander Change The Hybrid Mana Rule? | Magic: The Gathering: https://youtu.be/NGekz7XY5Jg Also check out Shuffle Up & PLay 113, watch the FULL COmmander gameplay here: https://youtu.be/9UvzGElPTE0 #mtgcommander #magicthegathering #mtggameplay Magic: The Gathering Gameplay like this is brought to you thanks to our wonderful Patreon community. Join to"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:20.170298+00:00",
+      "last_checked_at": "2026-12-17T22:00:08.057390+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC7-hR5EfgpM6oHfiGDkxfMA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA",
       "resolved_channel_id": "UC7-hR5EfgpM6oHfiGDkxfMA",
-      "recent_count": 6,
+      "recent_count": 5,
       "latest_published_at": "2026-12-17T17:39:53+00:00"
     },
     {
@@ -329,7 +755,7 @@
           "excerpt": "Become a MEMBER on YouTube: https://www.youtube.com/channel/UCaAuLET4Gy0CjrWOHuhTE_w/join Join the Discord - https://discord.gg/SYznAH5tv6 CC Aurora - https://fabrary.net/decks/01M7WNP20M075V2J2Z5XZKF4A2 Codex Journal - https://codexjournals.com/aggroblaze96 Use code AggroBlaze96 to save 10% at checkout! Metafy - https://metafy.gg/@aggroblaze96 Fablazing - h"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:03.370857+00:00",
+      "last_checked_at": "2026-12-17T21:59:51.267647+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCaAuLET4Gy0CjrWOHuhTE_w",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaAuLET4Gy0CjrWOHuhTE_w",
       "resolved_channel_id": "UCaAuLET4Gy0CjrWOHuhTE_w",
@@ -361,7 +787,7 @@
           "excerpt": "Buds!Wakefield was a doozy and Levia seems to be on top right now! Should we be freaking out? Nomi's edit: https://bsky.app/profile/xqueenofthelosersx.bsky.social/post/3n4iwatfxok22Like, comment, and subscribe!FRESH JUICE: An Indie Game Podcast: https://www.youtube.com/@FreshJuicePodQueer Competitor's League:https://bsky.app/profile/ellybird.bsky.social/post"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:13.154021+00:00",
+      "last_checked_at": "2026-12-17T22:00:01.134314+00:00",
       "resolved_url": "https://podcasts.apple.com/us/podcast/fresh-and-buds/id1586034048",
       "resolved_feed_url": "https://anchor.fm/s/687e1bbc/podcast/rss",
       "resolved_channel_id": null,
@@ -459,7 +885,7 @@
           "excerpt": "My MTG Arena Color Challenge continues. CGB Dragon Shield Sleeves are here - https://www.dragonshield.com/en-us/p/covertgoblue-sleeves-brushed-art-sleeves-standard-size/AT-18070 CoolStuffInc.com Promo Code CGB5 - https://www.coolstuffinc.com/cgb Dragon Shield Coupon Code CGB5 - https://dragonshield.com/?ref=CGB Decklist - https://moxfield.com/decks/cHeZfL8rf"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:23.061834+00:00",
+      "last_checked_at": "2026-12-17T22:00:10.986035+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC-UZjHl2kZ-6XKBLgbFgGAQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-UZjHl2kZ-6XKBLgbFgGAQ",
       "resolved_channel_id": "UC-UZjHl2kZ-6XKBLgbFgGAQ",
@@ -579,7 +1005,7 @@
           "excerpt": "A look back on all the new sets from 2026 and discussing what this year had in store for cEDH PROVIDENCE VEGAN DELI - providencevegandeli.com *USE CODE PLAYTOWIN10 FOR 10% OFF PATREON - https://www.patreon.com/playtowin DRAGONSHIELD AFFILIATE LINK - https://dragonshield.com/?ref=playtowin Use this code for 5% off!: playtowin5 MERCH - https://www.playtowinmtg"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:21.270820+00:00",
+      "last_checked_at": "2026-12-17T22:00:09.066071+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC7339iJMCETmek3jdx9LOkg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7339iJMCETmek3jdx9LOkg",
       "resolved_channel_id": "UC7339iJMCETmek3jdx9LOkg",
@@ -633,7 +1059,7 @@
           "excerpt": "⚔ Somebody STOP ME! Gundam Card Game GD06 Box Opening! ⚔ Our LATEST mecha playmats, sleeves and tokens!🤖👉 https://redzonerogue.com/ Check out our Gundam Card Game sponsor HERE 💫👉 https://fantasticrealmz.tcgplayerpro.com/ Check out more Gundam Card Game content HERE: https://www.youtube.com/playlist?list=PLhhu3Y6pAmx5qA-jP6iCQxg549_P7IHKc Support Via our Drag"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:06.620181+00:00",
+      "last_checked_at": "2026-12-17T21:59:54.576629+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCSl5xtiqtMuSFmO9Gs866ug",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSl5xtiqtMuSFmO9Gs866ug",
       "resolved_channel_id": "UCSl5xtiqtMuSFmO9Gs866ug",
@@ -732,7 +1158,7 @@
           "excerpt": ""
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:22.672268+00:00",
+      "last_checked_at": "2026-12-17T22:00:10.424956+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCh76d0-ff5eaN68V2OaoghA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA",
       "resolved_channel_id": "UCh76d0-ff5eaN68V2OaoghA",
@@ -853,7 +1279,7 @@
           "excerpt": "SUPPORT THE CHANNEL! Join this channel to get access to perks: https://www.youtube.com/channel/UCLYtjHT4lwcN8-e5Fh9Rigg/join 🎲MINMAX GAMES: https://www.minmaxgamesfab.com/discount/DMA 🎲My Dragon Shield Affiliate Link: https://www.dragonshield.com/webshop/us/?aff=24 JOIN THE ARMADA! 🎲 Metafy: https://metafy.gg/@dmarmada 🎲 Discord: https://discord.gg/r9vWQddbG"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:02.774963+00:00",
+      "last_checked_at": "2026-12-17T21:59:50.586072+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCLYtjHT4lwcN8-e5Fh9Rigg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLYtjHT4lwcN8-e5Fh9Rigg",
       "resolved_channel_id": "UCLYtjHT4lwcN8-e5Fh9Rigg",
@@ -929,7 +1355,7 @@
           "excerpt": "🏆 $20,000 USD is on the line in England as Calling: Wakefield begins! Players are battling for glory, huge prizes, and the chance to win in the flesh and blood... but only one can take down the Calling Champion title! 🎙️ Join Kyle \"Codycasts\" Mullings, and Simon Nielsen, and Gabe Sher as they bring you all the Classic Constructed action and a chance to WIN a"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:03.004454+00:00",
+      "last_checked_at": "2026-12-17T21:59:50.798951+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
@@ -1003,7 +1429,7 @@
           "excerpt": "🏆 $20,000 USD is on the line in England as Calling: Wakefield begins! Players are battling for glory, huge prizes, and the chance to win in the flesh and blood... but only one can take down the Calling Champion title! 🎙️ Join Kyle \"Codycasts\" Mullings, and Simon Nielsen, and Gabe Sher as they bring you all the Classic Constructed action and a chance to WIN a"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:07.173526+00:00",
+      "last_checked_at": "2026-12-17T21:59:55.166700+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
@@ -1078,7 +1504,7 @@
           "excerpt": "🏆 $20,000 USD is on the line in England as Calling: Wakefield begins! Players are battling for glory, huge prizes, and the chance to win in the flesh and blood... but only one can take down the Calling Champion title! 🎙️ Join Kyle \"Codycasts\" Mullings, and Simon Nielsen, and Gabe Sher as they bring you all the Classic Constructed action and a chance to WIN a"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:11.868444+00:00",
+      "last_checked_at": "2026-12-17T21:59:59.805179+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
@@ -1153,7 +1579,7 @@
           "excerpt": "🏆 $20,000 USD is on the line in England as Calling: Wakefield begins! Players are battling for glory, huge prizes, and the chance to win in the flesh and blood... but only one can take down the Calling Champion title! 🎙️ Join Kyle \"Codycasts\" Mullings, and Simon Nielsen, and Gabe Sher as they bring you all the Classic Constructed action and a chance to WIN a"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:06.445361+00:00",
+      "last_checked_at": "2026-12-17T21:59:54.413755+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
@@ -1230,7 +1656,7 @@
           "excerpt": "🏆 $20,000 USD is on the line in England as Calling: Wakefield begins! Players are battling for glory, huge prizes, and the chance to win in the flesh and blood... but only one can take down the Calling Champion title! 🎙️ Join Kyle \"Codycasts\" Mullings, and Simon Nielsen, and Gabe Sher as they bring you all the Classic Constructed action and a chance to WIN a"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:04.965513+00:00",
+      "last_checked_at": "2026-12-17T21:59:52.920352+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
@@ -1305,251 +1731,12 @@
           "excerpt": "🏆 $20,000 USD is on the line in England as Calling: Wakefield begins! Players are battling for glory, huge prizes, and the chance to win in the flesh and blood... but only one can take down the Calling Champion title! 🎙️ Join Kyle \"Codycasts\" Mullings, and Simon Nielsen, and Gabe Sher as they bring you all the Classic Constructed action and a chance to WIN a"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:09.658219+00:00",
+      "last_checked_at": "2026-12-17T21:59:57.802336+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
       "recent_count": 5,
       "latest_published_at": "2026-12-16T23:30:36+00:00"
-    },
-    {
-      "name": "Lupinefiasco / Daily FaB",
-      "platform": "youtube",
-      "language": "en",
-      "game_id": "flesh-and-blood",
-      "focus": [
-        "gameplay",
-        "matchups",
-        "decks"
-      ],
-      "url": "https://www.youtube.com/results?search_query=Lupinefiasco+Daily+FaB",
-      "id": "6c2ac7bc558d73b8",
-      "recent_items": [
-        {
-          "id": "9e76842b021a758cd76f",
-          "title": "2000 IQ Play | Flesh and Blood",
-          "url": "https://www.youtube.com/shorts/M1ck8tTA8dI",
-          "published_at": "2026-12-16T19:15:21+00:00",
-          "image_url": "https://i2.ytimg.com/vi/M1ck8tTA8dI/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Lupinefiasco",
-          "excerpt": "Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Journals: https://codexjournals.com/glliwk (Use code Lupine10 at checkout) Patreon: https://patre"
-        },
-        {
-          "id": "2eac6b49352023abc652",
-          "title": "Playing the BDIF with Tegan Flesh and Bad | Levia | Flesh and Blood | CC | Usurp the Shadow Throne",
-          "url": "https://www.youtube.com/watch?v=-T2EqPG4eVo",
-          "published_at": "2026-12-15T18:44:29+00:00",
-          "image_url": "https://i2.ytimg.com/vi/-T2EqPG4eVo/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Lupinefiasco",
-          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 17, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jo"
-        },
-        {
-          "id": "0ab8be00f43a0a4f7b63",
-          "title": "Daily FaB #369 | Jarl vs. Gravy | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
-          "url": "https://www.youtube.com/watch?v=gd6yC1DaZJ8",
-          "published_at": "2026-12-15T15:00:10+00:00",
-          "image_url": "https://i4.ytimg.com/vi/gd6yC1DaZJ8/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Lupinefiasco",
-          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 3, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jou"
-        },
-        {
-          "id": "4a10b7ac5a7272374885",
-          "title": "Adapting Huntsman Post-Wakefield | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
-          "url": "https://www.youtube.com/watch?v=fbwLEagdZAM",
-          "published_at": "2026-12-15T12:37:44+00:00",
-          "image_url": "https://i3.ytimg.com/vi/fbwLEagdZAM/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Lupinefiasco",
-          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 14, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jo"
-        },
-        {
-          "id": "941c580c6bd641730d31",
-          "title": "Blocking is Evil | Flesh and Blood",
-          "url": "https://www.youtube.com/shorts/vC4Yh--G5yk",
-          "published_at": "2026-12-14T01:53:56+00:00",
-          "image_url": "https://i3.ytimg.com/vi/vC4Yh--G5yk/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Lupinefiasco",
-          "excerpt": "Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Journals: https://codexjournals.com/glliwk (Use code Lupine10 at checkout) Patreon: https://patre"
-        },
-        {
-          "id": "77d47f4d2dd355cd7448",
-          "title": "Put on a Clinic with Dr. Mortimer | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
-          "url": "https://www.youtube.com/watch?v=m0O1C_Jp16g",
-          "published_at": "2026-12-12T13:13:54+00:00",
-          "image_url": "https://i2.ytimg.com/vi/m0O1C_Jp16g/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Lupinefiasco",
-          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 11, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jo"
-        },
-        {
-          "id": "c9b503f1afa5c19ebf82",
-          "title": "Can Jarl Beat Levia and Viserai? | Flesh and Blood | Classic Constructed | Usurp the Shadow Throne",
-          "url": "https://www.youtube.com/watch?v=3QntS1nYqD0",
-          "published_at": "2026-12-11T13:01:39+00:00",
-          "image_url": "https://i4.ytimg.com/vi/3QntS1nYqD0/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Lupinefiasco",
-          "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 10, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Shop Codex Journals: https://codexjournals.com/glliwk Use code Lupine10 at checkout Free Support! Bluesky: https://bsky.app/profile/lupinefia"
-        }
-      ],
-      "last_checked_at": "2026-12-17T17:54:03.568742+00:00",
-      "resolved_url": "https://www.youtube.com/channel/UCUn1ebI9uZFSRPAnPVLJgqQ",
-      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUn1ebI9uZFSRPAnPVLJgqQ",
-      "resolved_channel_id": "UCUn1ebI9uZFSRPAnPVLJgqQ",
-      "recent_count": 7,
-      "latest_published_at": "2026-12-16T19:15:21+00:00"
-    },
-    {
-      "name": "Thistle Tavern",
-      "platform": "youtube",
-      "language": "en",
-      "game_id": "flesh-and-blood",
-      "focus": [
-        "produtos",
-        "mercado"
-      ],
-      "url": "https://www.youtube.com/results?search_query=Thistle+Tavern+Flesh+and+Blood",
-      "id": "cdbed991ed310538",
-      "recent_items": [
-        {
-          "id": "6116d177c9aa57e14574",
-          "title": "Carousel Boutique Full Art From the NEW English MLP Card Game ✨ #mlptcg #shorts",
-          "url": "https://www.youtube.com/shorts/Ndv8bpcj_CA",
-          "published_at": "2026-12-16T18:48:58+00:00",
-          "image_url": "https://i3.ytimg.com/vi/Ndv8bpcj_CA/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Ripping the brand new English My Little Pony Card Game and Carousel Boutique comes out looking like a fairytale 🏰✨ Fantasy Wonderland Booster Pack 01 never disappoints! Would you play it or frame it? 👇 Follow for pack rips, TCG reveals, reviews and unboxings every week 🔥 Subscribe so you never miss a hit! #mlptcg #mylittlepony #kayou #fantasywonderland #mlpc"
-        },
-        {
-          "id": "9b3ce80b1b7a331120ad",
-          "title": "The English MLP TCG is finally in the UK 😱🦄",
-          "url": "https://www.youtube.com/shorts/PMnN0cKrAm4",
-          "published_at": "2026-12-15T14:10:14+00:00",
-          "image_url": "https://i1.ytimg.com/vi/PMnN0cKrAm4/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Everypony, it's HERE in the UK!! 🦄✨ Cracking a My Little Pony Card Game Fantasy Wonderland booster box and the bonus promo pack gave us THIS full-art Rarity (PR06) 😭💜 20 packs. 100 cards. 191 possibilities. Which pony are you chasing? Drop your best pony below 👇 Fantasy Wonderland packs and boxes are in stock now at thistletavern.com 🛒 #mlptcg #mylittlepony "
-        },
-        {
-          "id": "480faaec71a4957a32db",
-          "title": "Crystal Rose Sona Showcase Pull! 😍 Riftbound TCG Vendetta #RiftboundTCG #shorts",
-          "url": "https://www.youtube.com/shorts/5W5-W3qBaKE",
-          "published_at": "2026-12-13T17:00:34+00:00",
-          "image_url": "https://i2.ytimg.com/vi/5W5-W3qBaKE/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Just look at the texture on this **Sona, Harmonious Showcase (VEN-SP2)** featuring the stunning **Crystal Rose Sona** artwork! ✨ Pulled straight from **Riftbound: Vendetta** — it looks even better in person. 😍 👇 Hit SUBSCRIBE for more Riftbound: League of Legends TCG pack openings, Showcase hits, and big pulls from Thistle Tavern Cards! 🛒 Shop Riftbound TCG "
-        },
-        {
-          "id": "d031cb3875cb1771610d",
-          "title": "Riftbound TCG Promo Runes Showcase 👀 Which Colour Wins? #Riftbound #shorts",
-          "url": "https://www.youtube.com/shorts/p0-luIA4-4Y",
-          "published_at": "2026-12-13T08:00:21+00:00",
-          "image_url": "https://i1.ytimg.com/vi/p0-luIA4-4Y/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Just look at the shine on these **Riftbound TCG Full-Art Foil Promo Runes**! ✨ From Fury, Calm, Mind, and Body all the way to a full set of those stunning purple **Chaos Runes** — they look unreal in person. 😍 👇 Hit SUBSCRIBE for more Riftbound: League of Legends TCG openings, rare promos, and pack pulls from Thistle Tavern Cards! 🛒 Shop Riftbound TCG at Thi"
-        },
-        {
-          "id": "58108991843959aafe18",
-          "title": "Illusionist Players Are Gonna LOVE This Pull! 😍 Marvel Spears of Surreality #FABWakefield #shorts",
-          "url": "https://www.youtube.com/shorts/24eMjcIzXQI",
-          "published_at": "2026-12-12T20:45:04+00:00",
-          "image_url": "https://i3.ytimg.com/vi/24eMjcIzXQI/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Illusionist fans, look at that Cold Foil shine! ✨ We cracked another Flesh and Blood Tournament Pack live at Calling: Wakefield and pulled **Marvel Spears of Surreality (Red, TNP016)** — absolute fire artwork! 🔥 👇 Hit SUBSCRIBE for more Calling: Wakefield pack rips, Marvel pulls, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come say hi "
-        },
-        {
-          "id": "0f8f35c8f7f652367585",
-          "title": "Guardian Mains Look Away! 🛡️ Marvel Staunch Response Pull at Calling Wakefield #FABWakefield #shorts",
-          "url": "https://www.youtube.com/shorts/CUZLPO3rpec",
-          "published_at": "2026-12-12T19:45:00+00:00",
-          "image_url": "https://i4.ytimg.com/vi/CUZLPO3rpec/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Guardian players, this one's for you! 🛡️✨ We cracked another Flesh and Blood Tournament Pack live at Calling: Wakefield and hit this gorgeous Cold Foil **Marvel Staunch Response (Blue, TNP021)**! 👇 Hit SUBSCRIBE for more Calling: Wakefield pack rips, Marvel pulls, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come say hi to Thistle Taver"
-        },
-        {
-          "id": "e6639c075229db38300f",
-          "title": "Cold Foil Marvel Shred Straight From a Tournament Pack 😍 #FABWakefield #shorts",
-          "url": "https://www.youtube.com/shorts/_Rqw4lDu03Q",
-          "published_at": "2026-12-12T18:45:28+00:00",
-          "image_url": "https://i4.ytimg.com/vi/_Rqw4lDu03Q/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Back-to-back heat at Calling: Wakefield! 🔥 We cracked another Flesh and Blood Tournament Pack and pulled this stunning **Marvel Shred (Blue, TNP015)** — an absolute banger for Assassin players! 🗡️✨ 👇 Hit SUBSCRIBE for more Calling: Wakefield pack rips, Marvel pulls, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come find Thistle Tavern C"
-        },
-        {
-          "id": "bd60910f7b8a35a4f815",
-          "title": "MARVEL PULL at Calling Wakefield! 🤯 Emeritus Scolding Tournament Pack #FABWakefield #shorts",
-          "url": "https://www.youtube.com/shorts/Km_SUTQpW-k",
-          "published_at": "2026-12-12T17:45:47+00:00",
-          "image_url": "https://i4.ytimg.com/vi/Km_SUTQpW-k/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "We cracked a Flesh and Blood Tournament Pack live at Calling: Wakefield and hit this gorgeous **Marvel Emeritus Scolding (Yellow, TNP008)** — and yes, it's Silver Age legal! 🔥✨ 👇 Hit SUBSCRIBE for more Calling: Wakefield pulls, pack openings, and Flesh and Blood TCG shorts all weekend! At Calling: Wakefield? Come say hi to Thistle Tavern Cards right at the f"
-        },
-        {
-          "id": "420e2a3975907bd5f553",
-          "title": "Calling Wakefield Booth Tour! Gold Foils, Marvels & Signed Cards 🔥 #FABWakefield #shorts",
-          "url": "https://www.youtube.com/shorts/HdvK1rGa6Ew",
-          "published_at": "2026-12-11T09:18:06+00:00",
-          "image_url": "https://i1.ytimg.com/vi/HdvK1rGa6Ew/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "We're LIVE at Calling: Wakefield all weekend, right at the front entrance of WX Wakefield! 🔥 Come say hi to the Thistle Tavern Cards team, check out our brand new buy and sell kiosks, and hunt for your next grail. 👇 Hit SUBSCRIBE for more Flesh and Blood TCG pack openings, Calling vlogs, and big pulls from the UK's friendliest local game store! What we've br"
-        },
-        {
-          "id": "e5b171a852168ef36a85",
-          "title": "Flesh and Blood Dr Mortimer 1st Look At The Armory Deck",
-          "url": "https://www.youtube.com/watch?v=mptHzm62ZsU",
-          "published_at": "2026-12-10T20:00:03+00:00",
-          "image_url": "https://i2.ytimg.com/vi/mptHzm62ZsU/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "We’ll have the stuttering issue fixed for future videos. Thanks for bearing with us! Join us as we unbox the Flesh and Blood Dr Mortimer Armory Deck a 1st look at what’s inside! GET YOURS AT THISTLE TAVERN https://thistletavern.com/products/flesh-and-blood-tcg-armory-deck-dr-mortimer MASTERY PACK ASSASSIN SINGLES — AVAILABLE NOW https://thistletavern.com/col"
-        },
-        {
-          "id": "ed4afda2cf9ea2e0c983",
-          "title": "One Pack Wonder? Cyberpunk Welcome to Night City #Shorts",
-          "url": "https://www.youtube.com/shorts/OGLX6bcJIgI",
-          "published_at": "2026-12-10T18:27:15+00:00",
-          "image_url": "https://i4.ytimg.com/vi/OGLX6bcJIgI/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Thistle Tavern",
-          "excerpt": "Welcome to Night City, choom! 🌃 We're ripping packs of Cyberpunk: Welcome to Night City and chasing the biggest hits in the set. Rares, foils and full arts: what did we pull? Drop your best pull or your dream chase card in the comments 👇 Subscribe for daily TCG pack openings, unboxings and big pulls from your friendly local game shop 🃏 🛒 Shop Cyberpunk TCG a"
-        }
-      ],
-      "last_checked_at": "2026-12-17T17:54:11.105156+00:00",
-      "resolved_url": "https://www.youtube.com/channel/UC2B7t-qyrRDr296rr4MMbJQ",
-      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2B7t-qyrRDr296rr4MMbJQ",
-      "resolved_channel_id": "UC2B7t-qyrRDr296rr4MMbJQ",
-      "recent_count": 11,
-      "latest_published_at": "2026-12-16T18:48:58+00:00"
     },
     {
       "name": "Cardmarket Magic",
@@ -1599,67 +1786,12 @@
           "excerpt": "_______________________________ ➥ Buy and Sell your Magic: the Gathering cards: 🛒 https://www.cmkt.co/v ！Opinions expressed in this video are those of the video creator and not necessarily Cardmarket."
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:21.077662+00:00",
+      "last_checked_at": "2026-12-17T22:00:08.905495+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCwatLpmoIeoL9egqVW2Cxbw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwatLpmoIeoL9egqVW2Cxbw",
       "resolved_channel_id": "UCwatLpmoIeoL9egqVW2Cxbw",
       "recent_count": 3,
       "latest_published_at": "2026-12-16T18:36:36+00:00"
-    },
-    {
-      "name": "The Command Zone",
-      "platform": "youtube",
-      "language": "en",
-      "game_id": "magic",
-      "focus": [
-        "Commander",
-        "gameplay",
-        "deck tech",
-        "comunidade"
-      ],
-      "url": "https://www.youtube.com/results?search_query=The+Command+Zone+MTG",
-      "id": "a39c0c40bc7afe58",
-      "recent_items": [
-        {
-          "id": "54783ea2ff6bd7979351",
-          "title": "Does this solve EVERY Commander deck problem?",
-          "url": "https://www.youtube.com/shorts/Dw8p_E_FBRU",
-          "published_at": "2026-12-16T18:00:34+00:00",
-          "image_url": "https://i1.ytimg.com/vi/Dw8p_E_FBRU/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "The Command Zone",
-          "excerpt": "Do you run enough card draw in your deck? JLK thinks this is the most important solution to bad deck building! #commander #magicthegathering #gameknights"
-        },
-        {
-          "id": "7a7a236425c6c6ad7abd",
-          "title": "MAJOR Commander Unban and Bracket Changes | The Command Zone 780 | Magic: The Gathering MTG EDH",
-          "url": "https://www.youtube.com/watch?v=vC-d5-xRQ5M",
-          "published_at": "2026-12-14T19:00:37+00:00",
-          "image_url": "https://i3.ytimg.com/vi/vC-d5-xRQ5M/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "The Command Zone",
-          "excerpt": "Support the show and become a Patron! Be a part of our community, receive awesome rewards, and more :) http://www.patreon.com/commandzone ---------- Show Notes: New Unbans! New Brackets! What’s changed and what does it mean for Commander? The new Banned & Restricted Update is here, so don’t miss our breakdown of all today’s announcements as we lay out how Wi"
-        },
-        {
-          "id": "a3c6e3d086b9a0d9bae8",
-          "title": "The Complete Gift Guide for Magic Players | The Command Zone 779 | Gathering MTG Commander EDH",
-          "url": "https://www.youtube.com/watch?v=LTIlOfNl_GI",
-          "published_at": "2026-12-10T19:00:08+00:00",
-          "image_url": "https://i1.ytimg.com/vi/LTIlOfNl_GI/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "The Command Zone",
-          "excerpt": "Support the show and become a Patron! Be a part of our community, receive awesome rewards, and more! https://www.patreon.com/commandzone -------- Show Notes: Looking to make the holidays a little more Magical this year? We’ve got you covered with our complete Magic: The Gathering Holiday Gift Guide! Rachel and Murph are here with tips for everyone, from new "
-        }
-      ],
-      "last_checked_at": "2026-12-17T17:54:20.601237+00:00",
-      "resolved_url": "https://www.youtube.com/channel/UCLsiaNUb42gRAP7ewbJ0ecQ",
-      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ",
-      "resolved_channel_id": "UCLsiaNUb42gRAP7ewbJ0ecQ",
-      "recent_count": 3,
-      "latest_published_at": "2026-12-16T18:00:34+00:00"
     },
     {
       "name": "Commander at Home",
@@ -1697,7 +1829,7 @@
           "excerpt": "Support us on Patreon! https://patreon.com/CommanderAtHome - you can join our Discord community, get early access to every episode, as well as other merch and perks! Producers: Brian Kibler, Olivia Gobert-Hicks, Joshua Ryan Dietz Director: Joshua Ryan Dietz Director of Photography: Adam Leene Editor: Eilidh Lonie Sound Mixer: Drew O'Donnell Hair and Makeup: "
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:21.695170+00:00",
+      "last_checked_at": "2026-12-17T22:00:09.489140+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCK05AM3Ed_ckARsrWdQhzig",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK05AM3Ed_ckARsrWdQhzig",
       "resolved_channel_id": "UCK05AM3Ed_ckARsrWdQhzig",
@@ -1729,7 +1861,7 @@
           "excerpt": "Hayden Dale joins the show!! You may know him as a Calling Champion, an Australian National Champion, on stream casting Pro Tours, or from his Podcast: Arsenal Pass. But today, he's got his greatest challenge in the FAB yet: a matchup with Aidan on Three Floating Fight Nite. Join us for this CC showdown!! Support the show directly on Patreon! Patrons get an "
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:04.566613+00:00",
+      "last_checked_at": "2026-12-17T21:59:52.499157+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCxhcm_b7lGovw0yoo7YiB7Q",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxhcm_b7lGovw0yoo7YiB7Q",
       "resolved_channel_id": "UCxhcm_b7lGovw0yoo7YiB7Q",
@@ -1839,7 +1971,7 @@
           "excerpt": "Random Encounter is back and thanks to our new Emrakul, better than ever! Need some Magic cards? https://www.cardkingdom.com/mtggoldfish ► Read more about this deck (full article): https://www.mtggoldfish.com/articles/much-abrew-i-had-a-random-encounter-with-an-eldrazi-standard ► View this deck with the latest prices: https://www.mtggoldfish.com/deck/8061229"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:20.363395+00:00",
+      "last_checked_at": "2026-12-17T22:00:08.173026+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCZAZTSd0xnor7hJFmINIBIw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw",
       "resolved_channel_id": "UCZAZTSd0xnor7hJFmINIBIw",
@@ -1926,7 +2058,7 @@
           "excerpt": "Fyendal's Collection. For the first month free use code TCGTed Compendium of Rathe Pack - Bulk OR Banger?!?!"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:04.376097+00:00",
+      "last_checked_at": "2026-12-17T21:59:52.319725+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCOdxqo7yrE5CKVFHKHCnPsA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOdxqo7yrE5CKVFHKHCnPsA",
       "resolved_channel_id": "UCOdxqo7yrE5CKVFHKHCnPsA",
@@ -1981,7 +2113,7 @@
           "excerpt": "One Week until Calling: Portland! We look at the meta and make some predictions. 00:00 - Intro 01:10 - The Event 05:00 - The Meta 12:25 - DC's Predictions 13:30 - PDX Stuff This is a Members-First early access video! Become a Dice Commando Channel Member for access to exclusive videos, access to the Discord, and seasonal events: https://www.youtube.com/chann"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:03.178124+00:00",
+      "last_checked_at": "2026-12-17T21:59:50.961643+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCgclEXaTMqVFktXfEU0KCQw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgclEXaTMqVFktXfEU0KCQw",
       "resolved_channel_id": "UCgclEXaTMqVFktXfEU0KCQw",
@@ -2058,111 +2190,12 @@
           "excerpt": "#florian #fabtcg #fleshandbloodtcg #fabtcg #fleshandbloodtcg #lss #florian #thehunted #newplayers #fleshandbloodtcg #fleshandbloodtcg #deckprofile #thehunted #lss # #mtg #highseas #assassin #runeblade #gurdian #fabgurdian #newplayers #budget #budgetplayer #SuperSlam #cindra #malice #Viserai #levia #DRmortimer #budget #budgetdeck #drmortimer #market #fabmarke"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:04.136910+00:00",
+      "last_checked_at": "2026-12-17T21:59:52.149924+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC8tEld_YXspUwbe7UWiuwtg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8tEld_YXspUwbe7UWiuwtg",
       "resolved_channel_id": "UC8tEld_YXspUwbe7UWiuwtg",
       "recent_count": 5,
       "latest_published_at": "2026-12-16T02:24:11+00:00"
-    },
-    {
-      "name": "MaldHound",
-      "platform": "youtube",
-      "language": "en",
-      "game_id": "magic",
-      "focus": [
-        "Commander",
-        "humor",
-        "memes",
-        "comunidade"
-      ],
-      "url": "https://www.youtube.com/results?search_query=MaldHound+MTG",
-      "id": "c432eee2b1b51916",
-      "recent_items": [
-        {
-          "id": "92d60663eaf01d61b267",
-          "title": "Stop Being Cute",
-          "url": "https://www.youtube.com/shorts/kVsdTYLRqDc",
-          "published_at": "2026-12-16T00:04:40+00:00",
-          "image_url": "https://i4.ytimg.com/vi/kVsdTYLRqDc/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": ""
-        },
-        {
-          "id": "78a2ca98a94e51b1a1e6",
-          "title": "First Thoughts on New Brackets",
-          "url": "https://www.youtube.com/shorts/qwpYIwEGWg4",
-          "published_at": "2026-12-14T21:48:19+00:00",
-          "image_url": "https://i2.ytimg.com/vi/qwpYIwEGWg4/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": ""
-        },
-        {
-          "id": "e3dd307f74ee5c43203b",
-          "title": "Free Yourself From The Shackles of Green",
-          "url": "https://www.youtube.com/shorts/1lHCHbuX7Y0",
-          "published_at": "2026-12-14T02:04:40+00:00",
-          "image_url": "https://i2.ytimg.com/vi/1lHCHbuX7Y0/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": ""
-        },
-        {
-          "id": "f5618db74b8654db39d4",
-          "title": "I’m Warren Buffet Basically",
-          "url": "https://www.youtube.com/shorts/f1Z5T_sbr8M",
-          "published_at": "2026-12-13T01:55:39+00:00",
-          "image_url": "https://i3.ytimg.com/vi/f1Z5T_sbr8M/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": ""
-        },
-        {
-          "id": "ddf5445646a8cffe5c2d",
-          "title": "Ayli, Eternal Pilgrim Review",
-          "url": "https://www.youtube.com/shorts/D-wj5bddqfI",
-          "published_at": "2026-12-12T02:13:51+00:00",
-          "image_url": "https://i1.ytimg.com/vi/D-wj5bddqfI/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": "#mtg #mtgcommander #magicthegatheringcommunity"
-        },
-        {
-          "id": "6a1cbaecf5a672035996",
-          "title": "I CANNOT understand these players",
-          "url": "https://www.youtube.com/shorts/90RzQ14Kh4U",
-          "published_at": "2026-12-11T22:04:30+00:00",
-          "image_url": "https://i2.ytimg.com/vi/90RzQ14Kh4U/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": ""
-        },
-        {
-          "id": "0c7f68a2ff75057f42c2",
-          "title": "Green Player Luck",
-          "url": "https://www.youtube.com/shorts/vdEAjOiHTzU",
-          "published_at": "2026-12-11T05:20:27+00:00",
-          "image_url": "https://i3.ytimg.com/vi/vdEAjOiHTzU/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": ""
-        }
-      ],
-      "last_checked_at": "2026-12-17T17:54:24.028325+00:00",
-      "resolved_url": "https://www.youtube.com/channel/UCZfLLRbcus7Fm0STiCz0AfQ",
-      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZfLLRbcus7Fm0STiCz0AfQ",
-      "resolved_channel_id": "UCZfLLRbcus7Fm0STiCz0AfQ",
-      "recent_count": 7,
-      "latest_published_at": "2026-12-16T00:04:40+00:00"
     },
     {
       "name": "PleasantKenobi",
@@ -2210,24 +2243,13 @@
           "content_platform": "youtube",
           "author": "PleasantKenobi",
           "excerpt": "Join this channel as a member to get access to the discord server, things run on there, and occassional get abuse hurled at you by me (in Minecraft): https://www.youtube.com/channel/UC_b074DeDtbHukufPf2O1kw/join"
-        },
-        {
-          "id": "98d2f7c4db0cb2710d57",
-          "title": "Star Trek, Gambling and Grief",
-          "url": "https://www.youtube.com/watch?v=OlAD2PHXJVM",
-          "published_at": "2026-12-10T19:24:10+00:00",
-          "image_url": "https://i4.ytimg.com/vi/OlAD2PHXJVM/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "PleasantKenobi",
-          "excerpt": "It's time to live vicariously through me as I rip a Beam Me Up Bundle. Use the code KENOBI at checkout, when buying singles and sealed product from https://www.coolstuffinc.com And if you are buying Nerd Stuff in the Old World (Europe) be sure to check out: https://magicmadhouse.co.uk #startrek #mtg #magicthegathering"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:22.496230+00:00",
+      "last_checked_at": "2026-12-17T22:00:10.207036+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC_b074DeDtbHukufPf2O1kw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_b074DeDtbHukufPf2O1kw",
       "resolved_channel_id": "UC_b074DeDtbHukufPf2O1kw",
-      "recent_count": 4,
+      "recent_count": 3,
       "latest_published_at": "2026-12-15T18:40:43+00:00"
     },
     {
@@ -2299,7 +2321,7 @@
           "excerpt": "Join this channel to get access to perks: https://www.youtube.com/channel/UC663r9Jbqwv6ftJNZDdVVUg/join Into the AM Partner Link: https://www.intotheam.com/ASHTCG Bulk Recycle Program: https://docs.google.com/spreadsheets/d/1bTDSLmgxTmMVYES8Rxzat33RX5ykC34UTEIDYDs8QBY/edit?usp=sharing AshenWingzTCG Discord: https://discord.gg/k3jDNqXvP7 BlueSky: @ashenwingz."
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:04.757609+00:00",
+      "last_checked_at": "2026-12-17T21:59:52.677477+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC663r9Jbqwv6ftJNZDdVVUg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC663r9Jbqwv6ftJNZDdVVUg",
       "resolved_channel_id": "UC663r9Jbqwv6ftJNZDdVVUg",
@@ -2332,7 +2354,7 @@
           "excerpt": "#fabtcg #FleshandBloodTCG #FleshandBlood Looking for FaB Singles in Australia Why Not Check Out Jene's FAB Sales: https://www.facebook.com/groups/1392175722646030/ Due for some new clothes? And feel like supporting me why not check out INTO THE AM using this link https://intotheam.com/kloo-d-in for some cool apparel. Decklist - https://fabrary.net/decks/01M8"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:03.951159+00:00",
+      "last_checked_at": "2026-12-17T21:59:51.877090+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCaLIcHPzIDEP6BYFtTCPVpA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaLIcHPzIDEP6BYFtTCPVpA",
       "resolved_channel_id": "UCaLIcHPzIDEP6BYFtTCPVpA",
@@ -2386,7 +2408,7 @@
           "excerpt": "Shout out to our guests this week! @AleksaMTG and @samauraidancer"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:21.515972+00:00",
+      "last_checked_at": "2026-12-17T22:00:09.298660+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCum8N4KUUC0l_NK_mybvilg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCum8N4KUUC0l_NK_mybvilg",
       "resolved_channel_id": "UCum8N4KUUC0l_NK_mybvilg",
@@ -2419,7 +2441,7 @@
           "excerpt": "Tomer from @MTGGoldfishCommander discusses the most FUN commanders of the year! Want to support the channel? Here are the best ways: Patreon: patreon.com/joeydh Code 'joeydh' for a discount at https://www.dragonshield.com/?ref=joeydh My decklists: https://commandertemplate.com/u/joeydh Rodrigo Talks Magic: https://youtu.be/CsB6suiy3oU?si=19JR2COfww9t85as Tom"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:20.777891+00:00",
+      "last_checked_at": "2026-12-17T22:00:08.555428+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCApiDwDpn_JpzRGLZKrdr1g",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCApiDwDpn_JpzRGLZKrdr1g",
       "resolved_channel_id": "UCApiDwDpn_JpzRGLZKrdr1g",
@@ -2451,7 +2473,7 @@
           "excerpt": "TCGs have been booming for several years now, but we've seen this before. And last time, the industry saw a major crash. Could that happen today? Support me on Patreon: https://www.patreon.com/Sloopdoop BuytheSameToken: https://buythesametoken.com/?sca_ref=10901495.ZM85Uc2lehGqrKg Code: SLOOPDOOP-5 for 5% off! Codex Journals: https://codexjournals.com?bg_ref"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:06.797636+00:00",
+      "last_checked_at": "2026-12-17T21:59:54.756784+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCVM_MGFx-XJhOQHcGzzq2ZA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVM_MGFx-XJhOQHcGzzq2ZA",
       "resolved_channel_id": "UCVM_MGFx-XJhOQHcGzzq2ZA",
@@ -2495,7 +2517,7 @@
           "excerpt": "Broadcast 2026-12-08 Support LRR: http://patreon.com/loadingreadyrun Merch: https://store.loadingreadyrun.com Discord: https://discord.gg/lrr Twitch: https://www.twitch.tv/loadingreadyrun Check out our other channels! Video Games: http://youtube.com/LRRVG Tabletop: http://youtube.com/LRRTT Magic the Gathering: http://youtube.com/LRRMTG Comedy: http://youtube"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:20.896042+00:00",
+      "last_checked_at": "2026-12-17T22:00:08.737381+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCwjN2uVdL9A0i3gaIHKFzuA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwjN2uVdL9A0i3gaIHKFzuA",
       "resolved_channel_id": "UCwjN2uVdL9A0i3gaIHKFzuA",
@@ -2549,7 +2571,7 @@
           "excerpt": "🔥 if you want to thank / support me: http://www.patreon.com/playset_seho 🛒 here is my main inventory for sale: FaB single-cards on cardmarket: https://www.cardmarket.com/en/FleshAndBlood/Users/seho ----------------------------------------------------------------------------------------------------------------------------------------------------- #fabtcg #fle"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:09.999132+00:00",
+      "last_checked_at": "2026-12-17T21:59:58.183663+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCxQNxoQVvBWzOq_AsepzPzA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxQNxoQVvBWzOq_AsepzPzA",
       "resolved_channel_id": "UCxQNxoQVvBWzOq_AsepzPzA",
@@ -2581,7 +2603,7 @@
           "excerpt": "guests: @Bumbler @SaltyPhish @Twobold"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:23.858338+00:00",
+      "last_checked_at": "2026-12-17T22:00:11.774789+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCYqsJbDDngvxb_rbHzHpYGA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYqsJbDDngvxb_rbHzHpYGA",
       "resolved_channel_id": "UCYqsJbDDngvxb_rbHzHpYGA",
@@ -2612,7 +2634,7 @@
           "excerpt": "We talk about our results from the Vancouver Battle Grounds, and the most recent BnR announcement that took effect this week."
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:12.740888+00:00",
+      "last_checked_at": "2026-12-17T22:00:00.636347+00:00",
       "resolved_url": "https://podcasts.apple.com/br/podcast/on-the-bauble-flesh-and-blood-podcast/id1663413943",
       "resolved_feed_url": "https://anchor.fm/s/ab8af2f4/podcast/rss?fbclid=IwAR1pCKA6_wLNWDsn9OmIl4hJbF2W63wl2Hfx9Q2P1WMvP5j8RywI_OHLEDg",
       "resolved_channel_id": null,
@@ -2645,7 +2667,7 @@
           "excerpt": "2026 is coming to a close and that means the Arsenal Pass end of year reviews are in full swing. This weeks pod is all about the product releases this year. Which sets hit the mark, which left something to be desired? Hayden and Pankaj breakdown all their ratings for each set bestowed upon us through the year! Which were the hosts favourite? Which left Hayde"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:12.449717+00:00",
+      "last_checked_at": "2026-12-17T22:00:00.374630+00:00",
       "resolved_url": "https://arsenalpassfab.podbean.com/",
       "resolved_feed_url": "https://feed.podbean.com/arsenalpassfab/feed.xml",
       "resolved_channel_id": null,
@@ -2676,45 +2698,12 @@
           "excerpt": "Wanna Call-In? https://discord.gg/4Tx4hY3NNw merch: thetablepit-shop.fourthwall.com"
         }
       ],
-      "last_checked_at": "2026-12-17T17:54:08.860254+00:00",
+      "last_checked_at": "2026-12-17T21:59:56.842015+00:00",
       "resolved_url": "https://www.youtube.com/channel/UChqrar0bo7gt-ZodV8lIxlQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChqrar0bo7gt-ZodV8lIxlQ",
       "resolved_channel_id": "UChqrar0bo7gt-ZodV8lIxlQ",
       "recent_count": 1,
       "latest_published_at": "2026-12-11T18:23:30+00:00"
-    },
-    {
-      "name": "The Spike Feeders",
-      "platform": "youtube",
-      "language": "en",
-      "game_id": "magic",
-      "focus": [
-        "Commander",
-        "cEDH",
-        "gameplay",
-        "comunidade"
-      ],
-      "url": "https://www.youtube.com/results?search_query=The+Spike+Feeders+MTG",
-      "id": "20e030dce3d60bb7",
-      "recent_items": [
-        {
-          "id": "83efc4626127af1591c8",
-          "title": "cEDH Gameplay GOOFIN' | Lumra VS Godo VS Dack Fayden VS Selvala",
-          "url": "https://www.youtube.com/watch?v=WWSxPwEFZY4",
-          "published_at": "2026-12-10T20:30:04+00:00",
-          "image_url": "https://i4.ytimg.com/vi/WWSxPwEFZY4/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "The Spike Feeders",
-          "excerpt": "Check out Gamegenic's line of OFFICIALLY LICENSED Reality Fracture accessories https://www.gamegenic.com/magic-the-gathering/reality-fracture/ SELL YOUR CARDS to Star City Games and get a 30% store credit bonus! Sell Your Cards: https://bit.ly/sellyourcardstsf?aff=15 SCG Minneapolis: https://scgcon.starcitygames.com/event/scg-con-minneapolis-2027/aff=15 Spik"
-        }
-      ],
-      "last_checked_at": "2026-12-17T17:54:22.860993+00:00",
-      "resolved_url": "https://www.youtube.com/channel/UCGh7-4mDFssqhu_UpOwRzIA",
-      "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGh7-4mDFssqhu_UpOwRzIA",
-      "resolved_channel_id": "UCGh7-4mDFssqhu_UpOwRzIA",
-      "recent_count": 1,
-      "latest_published_at": "2026-12-10T20:30:04+00:00"
     },
     {
       "name": "Waning Moon Gaming",
@@ -2728,7 +2717,7 @@
       "url": "https://www.youtube.com/results?search_query=Waning+Moon+Gaming+Flesh+and+Blood",
       "id": "9c9565a3061c86d4",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:08.582877+00:00",
+      "last_checked_at": "2026-12-17T21:59:56.638426+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCeBISHA8ntguvqQGL596LyA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeBISHA8ntguvqQGL596LyA",
       "resolved_channel_id": "UCeBISHA8ntguvqQGL596LyA",
@@ -2747,7 +2736,7 @@
       "url": "https://www.youtube.com/results?search_query=Three+Vibing+Flesh+and+Blood",
       "id": "cd2c4524bc656a9e",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:19.410160+00:00",
+      "last_checked_at": "2026-12-17T22:00:07.282727+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Three+Vibing+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2767,7 +2756,7 @@
       "url": "https://www.youtube.com/results?search_query=The+Teklo+Foundry+Flesh+and+Blood",
       "id": "b321e2f6ac2485cd",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:03.768383+00:00",
+      "last_checked_at": "2026-12-17T21:59:51.641748+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCPwLCno02HJXdrvsqo1R67g",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPwLCno02HJXdrvsqo1R67g",
       "resolved_channel_id": "UCPwLCno02HJXdrvsqo1R67g",
@@ -2786,7 +2775,7 @@
       "url": "https://www.youtube.com/results?search_query=The+Salt+Collector+Flesh+and+Blood",
       "id": "369b0eb8a9f91571",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:10.530336+00:00",
+      "last_checked_at": "2026-12-17T21:59:58.731862+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCTmZO6ueflNWoRmHwMG6jtA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTmZO6ueflNWoRmHwMG6jtA",
       "resolved_channel_id": "UCTmZO6ueflNWoRmHwMG6jtA",
@@ -2806,7 +2795,7 @@
       "url": "https://www.youtube.com/results?search_query=The+Dive+Down+MTG+Podcast",
       "id": "dd592b7502ab6b9a",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:30.107823+00:00",
+      "last_checked_at": "2026-12-17T22:00:18.604590+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=The+Dive+Down+MTG+Podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2826,7 +2815,7 @@
       "url": "https://www.youtube.com/results?search_query=Command+Zone+Podcast",
       "id": "a7db3077224be2ad",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:27.654827+00:00",
+      "last_checked_at": "2026-12-17T22:00:15.959933+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Command+Zone+Podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2847,7 +2836,7 @@
       "url": "https://www.youtube.com/results?search_query=Spice8Rack+Magic",
       "id": "0e6dd713c898888c",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:22.246910+00:00",
+      "last_checked_at": "2026-12-17T22:00:09.948317+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCDJACu5LRKWE7sqagICB-ew",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDJACu5LRKWE7sqagICB-ew",
       "resolved_channel_id": "UCDJACu5LRKWE7sqagICB-ew",
@@ -2868,7 +2857,7 @@
       "url": "https://www.youtube.com/results?search_query=Spark+of+Genius+Flesh+and+Blood",
       "id": "4829be30276802d7",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:07.287854+00:00",
+      "last_checked_at": "2026-12-17T21:59:55.287097+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCsNvmmC9F9Y2gsMlvYJwqbA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsNvmmC9F9Y2gsMlvYJwqbA",
       "resolved_channel_id": "UCsNvmmC9F9Y2gsMlvYJwqbA",
@@ -2888,7 +2877,7 @@
       "url": "https://www.youtube.com/results?search_query=Sin+FABTCG",
       "id": "cf9e8d0629e54a58",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:07.929307+00:00",
+      "last_checked_at": "2026-12-17T21:59:55.969256+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCsqDsv0b88rC-ObBTEjf0MQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsqDsv0b88rC-ObBTEjf0MQ",
       "resolved_channel_id": "UCsqDsv0b88rC-ObBTEjf0MQ",
@@ -2907,7 +2896,7 @@
       "url": "https://www.youtube.com/results?search_query=Savage+Lands+News+Flesh+and+Blood",
       "id": "3c3bbd72067de19b",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:09.253510+00:00",
+      "last_checked_at": "2026-12-17T21:59:57.298015+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCI5yJdQ4y8r_3J9JCiyHIzQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI5yJdQ4y8r_3J9JCiyHIzQ",
       "resolved_channel_id": "UCI5yJdQ4y8r_3J9JCiyHIzQ",
@@ -2927,7 +2916,7 @@
       "url": "https://www.youtube.com/results?search_query=SNEEP+Flesh+and+Blood+TCG",
       "id": "9bded0b76a55939b",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:05.618850+00:00",
+      "last_checked_at": "2026-12-17T21:59:53.553899+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQgm4yHm46rSKn1J7tByovA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQgm4yHm46rSKn1J7tByovA",
       "resolved_channel_id": "UCQgm4yHm46rSKn1J7tByovA",
@@ -2947,7 +2936,7 @@
       "url": "https://www.twitch.tv/search?term=SNEEP%20Flesh%20and%20Blood",
       "id": "e1f39fd711f7471d",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:12.322490+00:00",
+      "last_checked_at": "2026-12-17T22:00:00.249463+00:00",
       "resolved_url": "https://www.twitch.tv/sneep",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2967,7 +2956,7 @@
       "url": "https://tcgrunaways.podbean.com/",
       "id": "f4033e0fb136d1f9",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:12.961620+00:00",
+      "last_checked_at": "2026-12-17T22:00:00.895061+00:00",
       "resolved_url": "https://tcgrunaways.podbean.com/",
       "resolved_feed_url": "https://feed.podbean.com/tcgrunaways/feed.xml",
       "resolved_channel_id": null,
@@ -2988,7 +2977,7 @@
       "url": "https://www.youtube.com/results?search_query=Rhystic+Studies+Magic",
       "id": "5097a37243d66036",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:22.012604+00:00",
+      "last_checked_at": "2026-12-17T22:00:09.833838+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC8e0Sg8TmRRFJytjEGhmVTg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg",
       "resolved_channel_id": "UC8e0Sg8TmRRFJytjEGhmVTg",
@@ -3007,7 +2996,7 @@
       "url": "https://www.youtube.com/results?search_query=Rage+of+Blasmophet",
       "id": "0de1c221803b2f3d",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:06.234263+00:00",
+      "last_checked_at": "2026-12-17T21:59:54.230608+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQ4luVroq2RQiO608p1n__A",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQ4luVroq2RQiO608p1n__A",
       "resolved_channel_id": "UCQ4luVroq2RQiO608p1n__A",
@@ -3027,7 +3016,7 @@
       "url": "https://www.youtube.com/results?search_query=Push+the+Point+Flesh+and+Blood",
       "id": "7ae6e4e6ffe728d6",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:06.979807+00:00",
+      "last_checked_at": "2026-12-17T21:59:54.927709+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCdOadfDBXY_vEK7hVaZIi_w",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdOadfDBXY_vEK7hVaZIi_w",
       "resolved_channel_id": "UCdOadfDBXY_vEK7hVaZIi_w",
@@ -3048,7 +3037,7 @@
       "url": "https://podcasts.apple.com/us/podcast/pitch-it-to-me-podcast/id1695399192",
       "id": "8e7554f55b6afa69",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:14.421648+00:00",
+      "last_checked_at": "2026-12-17T22:00:02.331318+00:00",
       "resolved_url": "https://podcasts.apple.com/us/podcast/pitch-it-to-me-podcast/id1695399192",
       "resolved_feed_url": "https://anchor.fm/s/e4fc19b4/podcast/rss",
       "resolved_channel_id": null,
@@ -3068,7 +3057,7 @@
       "url": "https://www.youtube.com/results?search_query=Pheano+Flesh+and+Blood",
       "id": "dd31a32586c1eda8",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:05.431910+00:00",
+      "last_checked_at": "2026-12-17T21:59:53.390884+00:00",
       "resolved_url": "https://www.youtube.com/channel/UClovSsTxY7VX2p7_6WaJhUA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClovSsTxY7VX2p7_6WaJhUA",
       "resolved_channel_id": "UClovSsTxY7VX2p7_6WaJhUA",
@@ -3088,7 +3077,7 @@
       "url": "https://www.twitch.tv/search?term=Pheano%20Flesh%20and%20Blood",
       "id": "873314309f24f42c",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:12.197277+00:00",
+      "last_checked_at": "2026-12-17T22:00:00.114627+00:00",
       "resolved_url": "https://www.twitch.tv/pheano",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3109,7 +3098,7 @@
       "url": "https://www.twitch.tv/search?term=NumotTheNummy",
       "id": "a05c1205abd181d3",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:24.464625+00:00",
+      "last_checked_at": "2026-12-17T22:00:12.438383+00:00",
       "resolved_url": "https://www.twitch.tv/numotthenummy",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3129,7 +3118,7 @@
       "url": "https://www.youtube.com/results?search_query=Man+Sant+Flesh+and+Blood",
       "id": "82be4e333da80b24",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:05.806093+00:00",
+      "last_checked_at": "2026-12-17T21:59:53.843852+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCW-mPwR8EnaclCDXp2HI8hQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCW-mPwR8EnaclCDXp2HI8hQ",
       "resolved_channel_id": "UCW-mPwR8EnaclCDXp2HI8hQ",
@@ -3149,7 +3138,7 @@
       "url": "https://www.twitch.tv/search?term=Man%20Sant%20Flesh%20and%20Blood",
       "id": "603367f4b4f35d74",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:12.042009+00:00",
+      "last_checked_at": "2026-12-17T21:59:59.970189+00:00",
       "resolved_url": "https://www.twitch.tv/mansant",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3170,7 +3159,7 @@
       "url": "https://www.twitch.tv/magic",
       "id": "f35fb0f0f3a64fd5",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:24.219593+00:00",
+      "last_checked_at": "2026-12-17T22:00:12.163564+00:00",
       "resolved_url": "https://www.twitch.tv/magic",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3190,7 +3179,7 @@
       "url": "https://www.youtube.com/results?search_query=MTGRemy",
       "id": "5cb2f12576a68c32",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:23.664339+00:00",
+      "last_checked_at": "2026-12-17T22:00:11.530310+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC3YmkUUyVZSnfPzy4smvgXA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3YmkUUyVZSnfPzy4smvgXA",
       "resolved_channel_id": "UC3YmkUUyVZSnfPzy4smvgXA",
@@ -3211,7 +3200,7 @@
       "url": "https://www.youtube.com/results?search_query=MTGGoldfish+Podcast",
       "id": "7ecd972721980b54",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:26.874167+00:00",
+      "last_checked_at": "2026-12-17T22:00:15.164511+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=MTGGoldfish+Podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3230,7 +3219,7 @@
       "url": "https://www.youtube.com/results?search_query=M-n-R+Cast+Flesh+and+Blood",
       "id": "057674591dcd7c7f",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:13.578120+00:00",
+      "last_checked_at": "2026-12-17T22:00:01.521416+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=M-n-R+Cast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3250,7 +3239,7 @@
       "url": "https://www.youtube.com/results?search_query=Lucky+Paper+Radio+MTG",
       "id": "ef4092363caba4b2",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:29.462053+00:00",
+      "last_checked_at": "2026-12-17T22:00:17.905338+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Lucky+Paper+Radio+MTG",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3269,7 +3258,7 @@
       "url": "https://www.youtube.com/results?search_query=Loro+Flesh+and+Blood+TCG",
       "id": "d67f07761612bb01",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:06.046049+00:00",
+      "last_checked_at": "2026-12-17T21:59:54.010632+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCV5U06pp0cdzM4JIfSDCCKQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV5U06pp0cdzM4JIfSDCCKQ",
       "resolved_channel_id": "UCV5U06pp0cdzM4JIfSDCCKQ",
@@ -3289,7 +3278,7 @@
       "url": "https://www.youtube.com/results?search_query=Lords+of+Limited+podcast",
       "id": "676551fb82670039",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:25.381556+00:00",
+      "last_checked_at": "2026-12-17T22:00:13.326409+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Lords+of+Limited+podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3309,7 +3298,7 @@
       "url": "https://www.youtube.com/results?search_query=Living+Legends+Podcast+Flesh+and+Blood",
       "id": "56021035d7d0a808",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:18.560310+00:00",
+      "last_checked_at": "2026-12-17T22:00:06.522123+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Living+Legends+Podcast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3329,7 +3318,7 @@
       "url": "https://www.youtube.com/results?search_query=Limited+Resources+podcast+MTG",
       "id": "831471ef31a52aa0",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:24.585176+00:00",
+      "last_checked_at": "2026-12-17T22:00:12.559893+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Limited+Resources+podcast+MTG",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3349,7 +3338,7 @@
       "url": "https://www.youtube.com/results?search_query=Instant+Speed+Flesh+and+Blood+podcast",
       "id": "1b980260c8b6c058",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:15.539730+00:00",
+      "last_checked_at": "2026-12-17T22:00:03.429013+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Instant+Speed+Flesh+and+Blood+podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3368,7 +3357,7 @@
       "url": "https://www.youtube.com/results?search_query=HamMan215+Flesh+and+Blood",
       "id": "f7c20c6196f886c9",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:05.214457+00:00",
+      "last_checked_at": "2026-12-17T21:59:53.150584+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCq_1Ku3spm-mcXlMLmwFKrA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq_1Ku3spm-mcXlMLmwFKrA",
       "resolved_channel_id": "UCq_1Ku3spm-mcXlMLmwFKrA",
@@ -3387,7 +3376,7 @@
       "url": "https://www.youtube.com/results?search_query=Goblin+Reserve+Flesh+and+Blood",
       "id": "ced4a8eb881d7f0f",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:10.175807+00:00",
+      "last_checked_at": "2026-12-17T21:59:58.346418+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCYfwqXqT8_Uo8aDcdtrAmJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYfwqXqT8_Uo8aDcdtrAmJw",
       "resolved_channel_id": "UCYfwqXqT8_Uo8aDcdtrAmJw",
@@ -3407,7 +3396,7 @@
       "url": "https://www.youtube.com/results?search_query=Flesh+and+Pod+podcast",
       "id": "ef5c03c1b168007c",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:16.953934+00:00",
+      "last_checked_at": "2026-12-17T22:00:04.855232+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Flesh+and+Pod+podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3427,7 +3416,7 @@
       "url": "https://www.youtube.com/results?search_query=Flesh+and+Bloodbrothers",
       "id": "c1261d786b374302",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:09.462763+00:00",
+      "last_checked_at": "2026-12-17T21:59:57.544267+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCcK0Zj_jIZ1O7E26uflO8mA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcK0Zj_jIZ1O7E26uflO8mA",
       "resolved_channel_id": "UCcK0Zj_jIZ1O7E26uflO8mA",
@@ -3446,7 +3435,7 @@
       "url": "https://www.youtube.com/results?search_query=Flesh+And+Bunny+Flesh+and+Blood",
       "id": "f9d0371fc5b829cb",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:11.507390+00:00",
+      "last_checked_at": "2026-12-17T21:59:59.433260+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC3F0uzAEWE1n_FaAxdvH1sQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3F0uzAEWE1n_FaAxdvH1sQ",
       "resolved_channel_id": "UC3F0uzAEWE1n_FaAxdvH1sQ",
@@ -3467,7 +3456,7 @@
       "url": "https://www.youtube.com/results?search_query=Faithless+Brewing+MTG",
       "id": "4b61f36c1c12b89d",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:30.811802+00:00",
+      "last_checked_at": "2026-12-17T22:00:19.418574+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Faithless+Brewing+MTG",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3485,7 +3474,7 @@
       "url": "https://www.youtube.com/results?search_query=FaBrika+Flesh+and+Blood",
       "id": "a164d2870c7dcf41",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:09.086257+00:00",
+      "last_checked_at": "2026-12-17T21:59:57.059958+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCGCyBk8JgFWMZNRmun2oqQA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCyBk8JgFWMZNRmun2oqQA",
       "resolved_channel_id": "UCGCyBk8JgFWMZNRmun2oqQA",
@@ -3504,7 +3493,7 @@
       "url": "https://www.youtube.com/results?search_query=FABLorian+Flesh+and+Blood",
       "id": "dce893b74ab06e94",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:09.834905+00:00",
+      "last_checked_at": "2026-12-17T21:59:57.970986+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCKyTxXySbcFXQ-CchbXA8LA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKyTxXySbcFXQ-CchbXA8LA",
       "resolved_channel_id": "UCKyTxXySbcFXQ-CchbXA8LA",
@@ -3525,7 +3514,7 @@
       "url": "https://www.youtube.com/results?search_query=FAB+Unofficial+Flesh+and+Blood",
       "id": "691adddc92d07acf",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:08.178122+00:00",
+      "last_checked_at": "2026-12-17T21:59:56.164021+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCuPR7ZkmJeQTKf3K6Ec0_gQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuPR7ZkmJeQTKf3K6Ec0_gQ",
       "resolved_channel_id": "UCuPR7ZkmJeQTKf3K6Ec0_gQ",
@@ -3545,7 +3534,7 @@
       "url": "https://www.youtube.com/results?search_query=Elder+Dragon+Hijinks",
       "id": "8df225f6759efda0",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:21.823273+00:00",
+      "last_checked_at": "2026-12-17T22:00:09.713519+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCW8G9RUYzzepznBq5Cn_3Bg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCW8G9RUYzzepznBq5Cn_3Bg",
       "resolved_channel_id": "UCW8G9RUYzzepznBq5Cn_3Bg",
@@ -3565,7 +3554,7 @@
       "url": "https://www.youtube.com/results?search_query=EDHRECast",
       "id": "61d27419ad5b2a5a",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:28.705437+00:00",
+      "last_checked_at": "2026-12-17T22:00:17.100703+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=EDHRECast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3585,7 +3574,7 @@
       "url": "https://www.youtube.com/results?search_query=Drive+to+Work+Mark+Rosewater",
       "id": "df9ad76b89bdd102",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:26.158509+00:00",
+      "last_checked_at": "2026-12-17T22:00:14.272423+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Drive+to+Work+Mark+Rosewater",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3605,7 +3594,7 @@
       "url": "https://www.youtube.com/results?search_query=DeadSummer+Art+Flesh+and+Blood+lore",
       "id": "1b3a8bb753003b16",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:11.699990+00:00",
+      "last_checked_at": "2026-12-17T21:59:59.635134+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCedz6mqYeQSzeSVa-3gOFIA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCedz6mqYeQSzeSVa-3gOFIA",
       "resolved_channel_id": "UCedz6mqYeQSzeSVa-3gOFIA",
@@ -3625,7 +3614,7 @@
       "url": "https://www.youtube.com/results?search_query=Crokeyz+MTG",
       "id": "43de6d0fb1b7dc27",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:23.238487+00:00",
+      "last_checked_at": "2026-12-17T22:00:11.225738+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCz3pj4DM9MuRWJ5nCCvBe_g",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCz3pj4DM9MuRWJ5nCCvBe_g",
       "resolved_channel_id": "UCz3pj4DM9MuRWJ5nCCvBe_g",
@@ -3646,7 +3635,7 @@
       "url": "https://www.twitch.tv/search?term=Crokeyz",
       "id": "2faec142f970957f",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:24.343902+00:00",
+      "last_checked_at": "2026-12-17T22:00:12.286026+00:00",
       "resolved_url": "https://www.twitch.tv/crokeyz",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3665,7 +3654,7 @@
       "url": "https://www.youtube.com/results?search_query=Crak+N+FaB+Flesh+and+Blood",
       "id": "a778f9015ac51476",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:11.302723+00:00",
+      "last_checked_at": "2026-12-17T21:59:59.174664+00:00",
       "resolved_url": "https://www.youtube.com/channel/UChJWWcfq-ZtjguzUR9CKSBA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChJWWcfq-ZtjguzUR9CKSBA",
       "resolved_channel_id": "UChJWWcfq-ZtjguzUR9CKSBA",
@@ -3685,7 +3674,7 @@
       "url": "https://www.youtube.com/results?search_query=Common+Language+Podcast+Flesh+and+Blood",
       "id": "a464633cf7c7a203",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:16.211247+00:00",
+      "last_checked_at": "2026-12-17T22:00:04.158456+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Common+Language+Podcast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3704,7 +3693,7 @@
       "url": "https://www.youtube.com/results?search_query=Chants+and+Daggers+Flesh+and+Blood",
       "id": "4f60fbed78f883f3",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:08.377850+00:00",
+      "last_checked_at": "2026-12-17T21:59:56.432700+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCBXMKnLM4TLaKlS13En1KFw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBXMKnLM4TLaKlS13En1KFw",
       "resolved_channel_id": "UCBXMKnLM4TLaKlS13En1KFw",
@@ -3724,7 +3713,7 @@
       "url": "https://www.youtube.com/results?search_query=Cardboard+and+Beyond+Flesh+and+Blood",
       "id": "7a3b05d4837a7836",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:17.630388+00:00",
+      "last_checked_at": "2026-12-17T22:00:05.652739+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Cardboard+and+Beyond+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3744,7 +3733,7 @@
       "url": "https://www.youtube.com/results?search_query=Card+Advantage+Flesh+and+Blood",
       "id": "bb1a8e905ba6f060",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:07.540189+00:00",
+      "last_checked_at": "2026-12-17T21:59:55.497382+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC8ODNScZNzHs8p5NQXbjTig",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ODNScZNzHs8p5NQXbjTig",
       "resolved_channel_id": "UC8ODNScZNzHs8p5NQXbjTig",
@@ -3763,7 +3752,7 @@
       "url": "https://www.youtube.com/results?search_query=Bronson+Flesh+and+Blood+TCG",
       "id": "c8b655fb179f8b5d",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:10.346830+00:00",
+      "last_checked_at": "2026-12-17T21:59:58.536710+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCN3LRt9wRyeIC1icFxXHFsw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN3LRt9wRyeIC1icFxXHFsw",
       "resolved_channel_id": "UCN3LRt9wRyeIC1icFxXHFsw",
@@ -3782,7 +3771,7 @@
       "url": "https://www.youtube.com/results?search_query=Block+Out+Party+Flesh+and+Blood",
       "id": "31c3007ed38ea2d9",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:07.737813+00:00",
+      "last_checked_at": "2026-12-17T21:59:55.730151+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCeHYxsbE2c6RHeYCDFofWHg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeHYxsbE2c6RHeYCDFofWHg",
       "resolved_channel_id": "UCeHYxsbE2c6RHeYCDFofWHg",
@@ -3802,7 +3791,7 @@
       "url": "https://www.youtube.com/results?search_query=Attack+Action+Podcast+Flesh+and+Blood",
       "id": "3bb9ba2e3b3c5ea8",
       "recent_items": [],
-      "last_checked_at": "2026-12-17T17:54:14.822799+00:00",
+      "last_checked_at": "2026-12-17T22:00:02.764433+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Attack+Action+Podcast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
