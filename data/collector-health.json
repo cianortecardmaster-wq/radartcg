@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T22:04:39.171622+00:00",
+  "generated_at": "2026-12-18T05:21:51.269972+00:00",
   "official_sources_configured": 21,
   "official_sources_ok": 20,
   "official_sources_failed": 1,
   "independent_sources_configured": 59,
-  "independent_sources_failed": 6,
+  "independent_sources_failed": 8,
   "media_sources_configured": 94,
   "media_sources_active_7d": 39,
-  "media_items_7d": 170,
+  "media_items_7d": 172,
   "media_sources_failed": 0,
   "people_configured": 86,
   "people_active_7d": 5,
@@ -15,10 +15,16 @@
   "people_sources_failed": 32,
   "errors": [
     {
-      "source_id": "fab-global",
-      "source": "Flesh and Blood Official",
-      "url": "https://fabtcg.com/en/articles/",
-      "error": "403 Client Error: Forbidden for url: https://fabtcg.com/en/articles/"
+      "source_id": "pokemon-cn",
+      "source": "Pokémon China",
+      "url": "https://www.pokemon.cn/topics-tcg/p/1",
+      "error": "HTTPSConnectionPool(host='www.pokemon.cn', port=443): Max retries exceeded with url: /topics-tcg/p/1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pokemon.cn', port=443) at 0x7f6773552000>, 'Connection to www.pokemon.cn timed out. (connect timeout=20)'))"
+    },
+    {
+      "source_id": "fab-insights",
+      "source": "FaB Insights",
+      "url": "https://www.fabinsights.net/",
+      "error": "HTTPSConnectionPool(host='www.fabinsights.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fabinsights.net', port=443) at 0x7f6774058590>, 'Connection to www.fabinsights.net timed out. (connect timeout=20)'))"
     },
     {
       "source_id": "rathe-adventures",
@@ -42,6 +48,12 @@
       "source_id": "icv2",
       "source": "ICv2",
       "url": "icv2.com",
+      "error": "slice(None, 3, None)"
+    },
+    {
+      "source_id": "wargamer-tcg",
+      "source": "Wargamer",
+      "url": "wargamer.com",
       "error": "slice(None, 3, None)"
     },
     {
