@@ -1,30 +1,24 @@
 {
-  "generated_at": "2026-12-18T05:21:51.269972+00:00",
+  "generated_at": "2026-12-18T19:49:23.694072+00:00",
   "official_sources_configured": 21,
-  "official_sources_ok": 20,
-  "official_sources_failed": 1,
+  "official_sources_ok": 21,
+  "official_sources_failed": 0,
   "independent_sources_configured": 59,
   "independent_sources_failed": 8,
   "media_sources_configured": 94,
-  "media_sources_active_7d": 39,
-  "media_items_7d": 172,
+  "media_sources_active_7d": 40,
+  "media_items_7d": 169,
   "media_sources_failed": 0,
   "people_configured": 86,
   "people_active_7d": 5,
-  "people_items_7d": 11,
+  "people_items_7d": 13,
   "people_sources_failed": 32,
   "errors": [
-    {
-      "source_id": "pokemon-cn",
-      "source": "Pokémon China",
-      "url": "https://www.pokemon.cn/topics-tcg/p/1",
-      "error": "HTTPSConnectionPool(host='www.pokemon.cn', port=443): Max retries exceeded with url: /topics-tcg/p/1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pokemon.cn', port=443) at 0x7f6773552000>, 'Connection to www.pokemon.cn timed out. (connect timeout=20)'))"
-    },
     {
       "source_id": "fab-insights",
       "source": "FaB Insights",
       "url": "https://www.fabinsights.net/",
-      "error": "HTTPSConnectionPool(host='www.fabinsights.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fabinsights.net', port=443) at 0x7f6774058590>, 'Connection to www.fabinsights.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='www.fabinsights.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fabinsights.net', port=443) at 0x7f49b67aaf30>, 'Connection to www.fabinsights.net timed out. (connect timeout=20)'))"
     },
     {
       "source_id": "rathe-adventures",
