@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T09:11:11.412785+00:00",
+  "generated_at": "2026-12-19T15:02:38.438147+00:00",
   "official_sources_configured": 21,
-  "official_sources_ok": 19,
-  "official_sources_failed": 2,
+  "official_sources_ok": 20,
+  "official_sources_failed": 1,
   "independent_sources_configured": 59,
-  "independent_sources_failed": 8,
+  "independent_sources_failed": 7,
   "media_sources_configured": 94,
   "media_sources_active_7d": 40,
-  "media_items_7d": 165,
+  "media_items_7d": 163,
   "media_sources_failed": 0,
   "people_configured": 86,
   "people_active_7d": 4,
@@ -15,22 +15,10 @@
   "people_sources_failed": 32,
   "errors": [
     {
-      "source_id": "yugioh-americas",
-      "source": "Yu-Gi-Oh! TCG Americas",
-      "url": "https://www.yugioh-card.com/en/news/",
-      "error": "403 Client Error: Forbidden for url: https://www.yugioh-card.com/en/news/"
-    },
-    {
-      "source_id": "yugioh-eu",
-      "source": "Yu-Gi-Oh! Europe",
-      "url": "https://www.yugioh-card.com/eu/category/news/?view=all",
-      "error": "403 Client Error: Forbidden for url: https://www.yugioh-card.com/eu/category/news/?view=all"
-    },
-    {
-      "source_id": "fab-insights",
-      "source": "FaB Insights",
-      "url": "https://www.fabinsights.net/",
-      "error": "HTTPSConnectionPool(host='www.fabinsights.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fabinsights.net', port=443) at 0x7faba1036b40>, 'Connection to www.fabinsights.net timed out. (connect timeout=20)'))"
+      "source_id": "fab-global",
+      "source": "Flesh and Blood Official",
+      "url": "https://fabtcg.com/en/articles/",
+      "error": "403 Client Error: Forbidden for url: https://fabtcg.com/en/articles/"
     },
     {
       "source_id": "rathe-adventures",
