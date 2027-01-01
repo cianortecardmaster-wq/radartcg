@@ -1,14 +1,199 @@
 {
-  "generated_at": "2027-01-01T17:21:04.515442+00:00",
+  "generated_at": "2027-01-01T23:32:49.545556+00:00",
   "window_days": 7,
   "count": 86,
   "artist_developer_count": 68,
   "pro_player_count": 18,
   "active_count": 4,
-  "content_count": 14,
+  "content_count": 16,
   "content_ready": true,
   "errors_count": 32,
   "people": [
+    {
+      "name": "Jim Davis",
+      "category": "pro-player",
+      "games": [
+        "magic"
+      ],
+      "roles": [
+        "Pro player",
+        "Criador diário"
+      ],
+      "description": "Jogador profissional e criador em tempo integral; vídeos, Twitch, artigos e séries de draft.",
+      "profiles": [
+        {
+          "platform": "website",
+          "label": "Site",
+          "url": "https://www.jimdavismtg.com/"
+        },
+        {
+          "platform": "youtube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@JimDavisMTG"
+        },
+        {
+          "platform": "twitch",
+          "label": "Twitch",
+          "url": "https://www.twitch.tv/jimdavismtg"
+        },
+        {
+          "platform": "x",
+          "label": "X",
+          "url": "https://x.com/JimDavisMTG"
+        },
+        {
+          "platform": "bluesky",
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/jimdavismtg.com"
+        },
+        {
+          "platform": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/jimdavismtg/"
+        },
+        {
+          "platform": "tiktok",
+          "label": "TikTok",
+          "url": "https://www.tiktok.com/@jimdavismtg"
+        }
+      ],
+      "content_sources": [
+        {
+          "name": "Jim Davis MTG",
+          "platform": "youtube",
+          "language": "en",
+          "game_id": "magic",
+          "url": "https://www.youtube.com/@JimDavisMTG",
+          "youtube_search_fallback": false,
+          "id": "3ca7e44ab2d804cb",
+          "recent_items": [
+            {
+              "id": "7aefc3e1a49568106fdd",
+              "title": "🤖 Draftsmith Take The Wheel! 🤖 - MTG Arena: 🚀 Star Trek 🚀",
+              "url": "https://www.youtube.com/watch?v=NbV9pLv908w",
+              "published_at": "2027-01-01T21:00:16+00:00",
+              "image_url": "https://i3.ytimg.com/vi/NbV9pLv908w/hqdefault.jpg",
+              "kind": "video",
+              "content_platform": "youtube",
+              "author": "Bronze To Mythic",
+              "excerpt": "Now that we've boldly gone to Mythic maybe it's time to let the robots drive? 🤖 Draftsmith Takes The Wheel has returned and this time the wheel is attached to a spaceship! 🌌 Untapped.gg is the best MtG overlay and it's not close. One of the coolest features Untapped Premium offers is Draftsmith! With dynamic card ratings to help make guide your draft and sug"
+            },
+            {
+              "id": "9908ee0e9ddf82d9b71e",
+              "title": "💎 Bronze To Mythic: Episode 22 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
+              "url": "https://www.youtube.com/watch?v=rD1MGSgEyVE",
+              "published_at": "2026-12-28T18:43:25+00:00",
+              "image_url": "https://i3.ytimg.com/vi/rD1MGSgEyVE/hqdefault.jpg",
+              "kind": "video",
+              "content_platform": "youtube",
+              "author": "Bronze To Mythic",
+              "excerpt": "Is the most deranged deck from this season our deliverance to Mythic?? 🤪🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology, d00mwa"
+            },
+            {
+              "id": "fa59f0e429328dea509f",
+              "title": "💎 Bronze To Mythic: Episode 21 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
+              "url": "https://www.youtube.com/watch?v=1Del-TFakjQ",
+              "published_at": "2026-12-27T18:08:12+00:00",
+              "image_url": "https://i2.ytimg.com/vi/1Del-TFakjQ/hqdefault.jpg",
+              "kind": "video",
+              "content_platform": "youtube",
+              "author": "Bronze To Mythic",
+              "excerpt": "After getting a trophy with whatever that was, we've got Mythic in our sights! 🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology,"
+            },
+            {
+              "id": "f847d648b1d694015ae4",
+              "title": "💎 Bronze To Mythic: Episode 20 - Starting Rank: Diamond 2 - MTG Arena: 🚀 Star Trek 🚀",
+              "url": "https://www.youtube.com/watch?v=w_Or3TN1WdM",
+              "published_at": "2026-12-25T23:58:20+00:00",
+              "image_url": "https://i4.ytimg.com/vi/w_Or3TN1WdM/hqdefault.jpg",
+              "kind": "video",
+              "content_platform": "youtube",
+              "author": "Bronze To Mythic",
+              "excerpt": "Did someone say soupy poopy? 💩 Welcome to Bronze to Mythic, the show where I show you how to go from the depths of Bronze all the way to the heights of Mythic! Follow along and learn what it's like to move through the ranks all the way to the top. The entire run will be streamed on my Twitch channel and featured here on YouTube one draft per episode. 🔴 Bronz"
+            }
+          ],
+          "last_checked_at": "2027-01-01T23:32:49.057008+00:00",
+          "resolved_url": "https://www.youtube.com/channel/UCocZb0xawRZuE1CKpUvOM8A",
+          "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCocZb0xawRZuE1CKpUvOM8A",
+          "resolved_channel_id": "UCocZb0xawRZuE1CKpUvOM8A",
+          "recent_count": 4,
+          "latest_published_at": "2027-01-01T21:00:16+00:00"
+        },
+        {
+          "name": "Jim Davis MTG",
+          "platform": "twitch",
+          "twitch_login": "jimdavismtg",
+          "language": "en",
+          "game_id": "magic",
+          "url": "https://www.twitch.tv/jimdavismtg",
+          "id": "30290ddbff005188",
+          "recent_items": [],
+          "last_checked_at": "2027-01-01T23:32:49.288240+00:00",
+          "resolved_url": "https://www.twitch.tv/jimdavismtg",
+          "resolved_feed_url": null,
+          "resolved_channel_id": null,
+          "recent_count": 0,
+          "latest_published_at": null
+        }
+      ],
+      "id": "bb0f2f7699cc48ef",
+      "recent_items": [
+        {
+          "id": "7aefc3e1a49568106fdd",
+          "title": "🤖 Draftsmith Take The Wheel! 🤖 - MTG Arena: 🚀 Star Trek 🚀",
+          "url": "https://www.youtube.com/watch?v=NbV9pLv908w",
+          "published_at": "2027-01-01T21:00:16+00:00",
+          "image_url": "https://i3.ytimg.com/vi/NbV9pLv908w/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Bronze To Mythic",
+          "excerpt": "Now that we've boldly gone to Mythic maybe it's time to let the robots drive? 🤖 Draftsmith Takes The Wheel has returned and this time the wheel is attached to a spaceship! 🌌 Untapped.gg is the best MtG overlay and it's not close. One of the coolest features Untapped Premium offers is Draftsmith! With dynamic card ratings to help make guide your draft and sug",
+          "source_name": "Jim Davis MTG",
+          "source_platform": "youtube"
+        },
+        {
+          "id": "9908ee0e9ddf82d9b71e",
+          "title": "💎 Bronze To Mythic: Episode 22 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
+          "url": "https://www.youtube.com/watch?v=rD1MGSgEyVE",
+          "published_at": "2026-12-28T18:43:25+00:00",
+          "image_url": "https://i3.ytimg.com/vi/rD1MGSgEyVE/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Bronze To Mythic",
+          "excerpt": "Is the most deranged deck from this season our deliverance to Mythic?? 🤪🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology, d00mwa",
+          "source_name": "Jim Davis MTG",
+          "source_platform": "youtube"
+        },
+        {
+          "id": "fa59f0e429328dea509f",
+          "title": "💎 Bronze To Mythic: Episode 21 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
+          "url": "https://www.youtube.com/watch?v=1Del-TFakjQ",
+          "published_at": "2026-12-27T18:08:12+00:00",
+          "image_url": "https://i2.ytimg.com/vi/1Del-TFakjQ/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Bronze To Mythic",
+          "excerpt": "After getting a trophy with whatever that was, we've got Mythic in our sights! 🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology,",
+          "source_name": "Jim Davis MTG",
+          "source_platform": "youtube"
+        },
+        {
+          "id": "f847d648b1d694015ae4",
+          "title": "💎 Bronze To Mythic: Episode 20 - Starting Rank: Diamond 2 - MTG Arena: 🚀 Star Trek 🚀",
+          "url": "https://www.youtube.com/watch?v=w_Or3TN1WdM",
+          "published_at": "2026-12-25T23:58:20+00:00",
+          "image_url": "https://i4.ytimg.com/vi/w_Or3TN1WdM/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Bronze To Mythic",
+          "excerpt": "Did someone say soupy poopy? 💩 Welcome to Bronze to Mythic, the show where I show you how to go from the depths of Bronze all the way to the heights of Mythic! Follow along and learn what it's like to move through the ranks all the way to the top. The entire run will be streamed on my Twitch channel and featured here on YouTube one draft per episode. 🔴 Bronz",
+          "source_name": "Jim Davis MTG",
+          "source_platform": "youtube"
+        }
+      ],
+      "recent_count": 4,
+      "latest_published_at": "2027-01-01T21:00:16+00:00"
+    },
     {
       "name": "Andrea Mengucci",
       "category": "pro-player",
@@ -124,7 +309,7 @@
               "excerpt": "Time stamps: 0:00 Draft 14:23 Round1 20:03 Round2 23:14 Round3 36:43 Round4 44:31 Round5 50:34 Round6 Want to get premium card accessories like Mengu? Heavy Play is the answer. Their magnetic cases are some of the best in the game. Keeping your cards safe, secure, and looking amazing at your LGS. Head to heavyplay.com/MENGU and use code MENGU for 10% off! Th"
             }
           ],
-          "last_checked_at": "2027-01-01T17:21:03.109807+00:00",
+          "last_checked_at": "2027-01-01T23:32:48.419779+00:00",
           "resolved_url": "https://www.youtube.com/channel/UCwIFsLCPrc1NGoNS0OGn0mw",
           "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwIFsLCPrc1NGoNS0OGn0mw",
           "resolved_channel_id": "UCwIFsLCPrc1NGoNS0OGn0mw",
@@ -140,6 +325,17 @@
           "youtube_search_fallback": false,
           "id": "d6d52298457dd5dd",
           "recent_items": [
+            {
+              "id": "0352330d5243f12742cb",
+              "title": "Spy Combo in Pauper has the Highest Winrate! #paupermtg #paupermtgo #mtgpaupergameplay #mtgpauper",
+              "url": "https://www.youtube.com/shorts/nA5iH3jdURU",
+              "published_at": "2027-01-01T19:00:09+00:00",
+              "image_url": "https://i3.ytimg.com/vi/nA5iH3jdURU/hqdefault.jpg",
+              "kind": "video",
+              "content_platform": "youtube",
+              "author": "Mengu's Workshop",
+              "excerpt": "This channel is sponsored by CARDTRADER and HEAVYPLAY! Use the code MENGU for extra discount! Do you want to buy our super cool CardTrader TOKENS? Shop here: https://www.cardtrader.com/it/games/magic/expansions/cardtrader-tokens/categories/magic-token-emblem/blueprints_search?sort=name+asc&share_code=MENGU CARDTRADER: https://www.cardtrader.com/it/invite/MEN"
+            },
             {
               "id": "195b0d8d5d8e1504b9e2",
               "title": "HOW to play COMPETITIVE with only 50€! | Olympia vs Dr. Mortimer | Flesh and Blood | FABTCG",
@@ -174,12 +370,12 @@
               "excerpt": "This channel is sponsored by CARDTRADER and HEAVYPLAY! Use the code MENGU for extra discount! Do you want to buy our super cool CardTrader TOKENS? Shop here: https://www.cardtrader.com/it/games/magic/expansions/cardtrader-tokens/categories/magic-token-emblem/blueprints_search?sort=name+asc&share_code=MENGU CARDTRADER: https://www.cardtrader.com/it/invite/MEN"
             }
           ],
-          "last_checked_at": "2027-01-01T17:21:03.404814+00:00",
+          "last_checked_at": "2027-01-01T23:32:48.646141+00:00",
           "resolved_url": "https://www.youtube.com/channel/UCGZdKNOxKdSNL1Qht9aC8tQ",
           "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGZdKNOxKdSNL1Qht9aC8tQ",
           "resolved_channel_id": "UCGZdKNOxKdSNL1Qht9aC8tQ",
-          "recent_count": 3,
-          "latest_published_at": "2026-12-31T20:00:21+00:00"
+          "recent_count": 4,
+          "latest_published_at": "2027-01-01T19:00:09+00:00"
         },
         {
           "name": "Andrea Mengucci",
@@ -190,7 +386,7 @@
           "url": "https://www.twitch.tv/andreamengucci",
           "id": "5339172b5454719e",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:03.717440+00:00",
+          "last_checked_at": "2027-01-01T23:32:48.808859+00:00",
           "resolved_url": "https://www.twitch.tv/andreamengucci",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -200,6 +396,19 @@
       ],
       "id": "aebc613c27e321f2",
       "recent_items": [
+        {
+          "id": "0352330d5243f12742cb",
+          "title": "Spy Combo in Pauper has the Highest Winrate! #paupermtg #paupermtgo #mtgpaupergameplay #mtgpauper",
+          "url": "https://www.youtube.com/shorts/nA5iH3jdURU",
+          "published_at": "2027-01-01T19:00:09+00:00",
+          "image_url": "https://i3.ytimg.com/vi/nA5iH3jdURU/hqdefault.jpg",
+          "kind": "video",
+          "content_platform": "youtube",
+          "author": "Mengu's Workshop",
+          "excerpt": "This channel is sponsored by CARDTRADER and HEAVYPLAY! Use the code MENGU for extra discount! Do you want to buy our super cool CardTrader TOKENS? Shop here: https://www.cardtrader.com/it/games/magic/expansions/cardtrader-tokens/categories/magic-token-emblem/blueprints_search?sort=name+asc&share_code=MENGU CARDTRADER: https://www.cardtrader.com/it/invite/MEN",
+          "source_name": "Mengu's Workshop",
+          "source_platform": "youtube"
+        },
         {
           "id": "9c0fb7e2143fad110c71",
           "title": "Playing 4 Griselbrand in Modern! Mission Goryo is fun! | Modern | MTGO",
@@ -318,8 +527,8 @@
           "source_platform": "youtube"
         }
       ],
-      "recent_count": 9,
-      "latest_published_at": "2027-01-01T17:00:03+00:00"
+      "recent_count": 10,
+      "latest_published_at": "2027-01-01T19:00:09+00:00"
     },
     {
       "name": "Reza Afshar",
@@ -376,7 +585,7 @@
           "url": "https://rezaafshar.artstation.com/",
           "id": "20955e06edd78ba9",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:01.656754+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.074750+00:00",
           "resolved_url": "https://rezaafshar.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -405,7 +614,7 @@
               "excerpt": ""
             }
           ],
-          "last_checked_at": "2027-01-01T17:21:01.771268+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.186605+00:00",
           "resolved_url": "https://www.youtube.com/channel/UCtDQNLj3bZ_jBFtdz5w40aQ",
           "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtDQNLj3bZ_jBFtdz5w40aQ",
           "resolved_channel_id": "UCtDQNLj3bZ_jBFtdz5w40aQ",
@@ -431,167 +640,6 @@
       ],
       "recent_count": 1,
       "latest_published_at": "2026-12-29T08:27:01+00:00"
-    },
-    {
-      "name": "Jim Davis",
-      "category": "pro-player",
-      "games": [
-        "magic"
-      ],
-      "roles": [
-        "Pro player",
-        "Criador diário"
-      ],
-      "description": "Jogador profissional e criador em tempo integral; vídeos, Twitch, artigos e séries de draft.",
-      "profiles": [
-        {
-          "platform": "website",
-          "label": "Site",
-          "url": "https://www.jimdavismtg.com/"
-        },
-        {
-          "platform": "youtube",
-          "label": "YouTube",
-          "url": "https://www.youtube.com/@JimDavisMTG"
-        },
-        {
-          "platform": "twitch",
-          "label": "Twitch",
-          "url": "https://www.twitch.tv/jimdavismtg"
-        },
-        {
-          "platform": "x",
-          "label": "X",
-          "url": "https://x.com/JimDavisMTG"
-        },
-        {
-          "platform": "bluesky",
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/jimdavismtg.com"
-        },
-        {
-          "platform": "instagram",
-          "label": "Instagram",
-          "url": "https://www.instagram.com/jimdavismtg/"
-        },
-        {
-          "platform": "tiktok",
-          "label": "TikTok",
-          "url": "https://www.tiktok.com/@jimdavismtg"
-        }
-      ],
-      "content_sources": [
-        {
-          "name": "Jim Davis MTG",
-          "platform": "youtube",
-          "language": "en",
-          "game_id": "magic",
-          "url": "https://www.youtube.com/@JimDavisMTG",
-          "youtube_search_fallback": false,
-          "id": "3ca7e44ab2d804cb",
-          "recent_items": [
-            {
-              "id": "9908ee0e9ddf82d9b71e",
-              "title": "💎 Bronze To Mythic: Episode 22 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
-              "url": "https://www.youtube.com/watch?v=rD1MGSgEyVE",
-              "published_at": "2026-12-28T18:43:25+00:00",
-              "image_url": "https://i3.ytimg.com/vi/rD1MGSgEyVE/hqdefault.jpg",
-              "kind": "video",
-              "content_platform": "youtube",
-              "author": "Bronze To Mythic",
-              "excerpt": "Is the most deranged deck from this season our deliverance to Mythic?? 🤪🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology, d00mwa"
-            },
-            {
-              "id": "fa59f0e429328dea509f",
-              "title": "💎 Bronze To Mythic: Episode 21 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
-              "url": "https://www.youtube.com/watch?v=1Del-TFakjQ",
-              "published_at": "2026-12-27T18:08:12+00:00",
-              "image_url": "https://i2.ytimg.com/vi/1Del-TFakjQ/hqdefault.jpg",
-              "kind": "video",
-              "content_platform": "youtube",
-              "author": "Bronze To Mythic",
-              "excerpt": "After getting a trophy with whatever that was, we've got Mythic in our sights! 🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology,"
-            },
-            {
-              "id": "f847d648b1d694015ae4",
-              "title": "💎 Bronze To Mythic: Episode 20 - Starting Rank: Diamond 2 - MTG Arena: 🚀 Star Trek 🚀",
-              "url": "https://www.youtube.com/watch?v=w_Or3TN1WdM",
-              "published_at": "2026-12-25T23:58:20+00:00",
-              "image_url": "https://i4.ytimg.com/vi/w_Or3TN1WdM/hqdefault.jpg",
-              "kind": "video",
-              "content_platform": "youtube",
-              "author": "Bronze To Mythic",
-              "excerpt": "Did someone say soupy poopy? 💩 Welcome to Bronze to Mythic, the show where I show you how to go from the depths of Bronze all the way to the heights of Mythic! Follow along and learn what it's like to move through the ranks all the way to the top. The entire run will be streamed on my Twitch channel and featured here on YouTube one draft per episode. 🔴 Bronz"
-            }
-          ],
-          "last_checked_at": "2027-01-01T17:21:03.971313+00:00",
-          "resolved_url": "https://www.youtube.com/channel/UCocZb0xawRZuE1CKpUvOM8A",
-          "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCocZb0xawRZuE1CKpUvOM8A",
-          "resolved_channel_id": "UCocZb0xawRZuE1CKpUvOM8A",
-          "recent_count": 3,
-          "latest_published_at": "2026-12-28T18:43:25+00:00"
-        },
-        {
-          "name": "Jim Davis MTG",
-          "platform": "twitch",
-          "twitch_login": "jimdavismtg",
-          "language": "en",
-          "game_id": "magic",
-          "url": "https://www.twitch.tv/jimdavismtg",
-          "id": "30290ddbff005188",
-          "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:04.255784+00:00",
-          "resolved_url": "https://www.twitch.tv/jimdavismtg",
-          "resolved_feed_url": null,
-          "resolved_channel_id": null,
-          "recent_count": 0,
-          "latest_published_at": null
-        }
-      ],
-      "id": "bb0f2f7699cc48ef",
-      "recent_items": [
-        {
-          "id": "9908ee0e9ddf82d9b71e",
-          "title": "💎 Bronze To Mythic: Episode 22 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
-          "url": "https://www.youtube.com/watch?v=rD1MGSgEyVE",
-          "published_at": "2026-12-28T18:43:25+00:00",
-          "image_url": "https://i3.ytimg.com/vi/rD1MGSgEyVE/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Bronze To Mythic",
-          "excerpt": "Is the most deranged deck from this season our deliverance to Mythic?? 🤪🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology, d00mwa",
-          "source_name": "Jim Davis MTG",
-          "source_platform": "youtube"
-        },
-        {
-          "id": "fa59f0e429328dea509f",
-          "title": "💎 Bronze To Mythic: Episode 21 - Starting Rank: Diamond 1 - MTG Arena: 🚀 Star Trek 🚀",
-          "url": "https://www.youtube.com/watch?v=1Del-TFakjQ",
-          "published_at": "2026-12-27T18:08:12+00:00",
-          "image_url": "https://i2.ytimg.com/vi/1Del-TFakjQ/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Bronze To Mythic",
-          "excerpt": "After getting a trophy with whatever that was, we've got Mythic in our sights! 🏆 Looking for even more drafties??? Come check out Cube4Charity! 🔴 We're doing another year of Cube4Charity! 2 days of Powered Cube drafting on Arena all while raising money for The American Foundation for Suicide Prevention (AFSP) 🔴 The teams will be myself, YungDingo, Headology,",
-          "source_name": "Jim Davis MTG",
-          "source_platform": "youtube"
-        },
-        {
-          "id": "f847d648b1d694015ae4",
-          "title": "💎 Bronze To Mythic: Episode 20 - Starting Rank: Diamond 2 - MTG Arena: 🚀 Star Trek 🚀",
-          "url": "https://www.youtube.com/watch?v=w_Or3TN1WdM",
-          "published_at": "2026-12-25T23:58:20+00:00",
-          "image_url": "https://i4.ytimg.com/vi/w_Or3TN1WdM/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Bronze To Mythic",
-          "excerpt": "Did someone say soupy poopy? 💩 Welcome to Bronze to Mythic, the show where I show you how to go from the depths of Bronze all the way to the heights of Mythic! Follow along and learn what it's like to move through the ranks all the way to the top. The entire run will be streamed on my Twitch channel and featured here on YouTube one draft per episode. 🔴 Bronz",
-          "source_name": "Jim Davis MTG",
-          "source_platform": "youtube"
-        }
-      ],
-      "recent_count": 3,
-      "latest_published_at": "2026-12-28T18:43:25+00:00"
     },
     {
       "name": "Yuki Lee Bender",
@@ -669,7 +717,7 @@
           "url": "https://yuginmaffioli.artstation.com/",
           "id": "e59eb2442642af3f",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:03.001246+00:00",
+          "last_checked_at": "2027-01-01T23:32:48.298540+00:00",
           "resolved_url": "https://yuginmaffioli.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -708,7 +756,7 @@
           "url": "https://yiian.artstation.com/",
           "id": "04b0c3059826bc55",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.884384+00:00",
+          "last_checked_at": "2027-01-01T23:32:48.181341+00:00",
           "resolved_url": "https://yiian.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -752,7 +800,7 @@
           "url": "https://wisnutan.artstation.com/",
           "id": "d8672361aa948656",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.767952+00:00",
+          "last_checked_at": "2027-01-01T23:32:48.069080+00:00",
           "resolved_url": "https://wisnutan.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -791,7 +839,7 @@
           "url": "https://corbenyx.artstation.com/",
           "id": "9483b28f5e77cdde",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.655584+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.946366+00:00",
           "resolved_url": "https://corbenyx.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -852,7 +900,7 @@
           "url": "https://www.artstation.com/morano",
           "id": "49c9e176ceb6824c",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.542256+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.831340+00:00",
           "resolved_url": "https://www.artstation.com/morano",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -974,7 +1022,7 @@
           "url": "https://simondominic.artstation.com/",
           "id": "e2f5ed1564770040",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.427899+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.722431+00:00",
           "resolved_url": "https://simondominic.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1037,7 +1085,7 @@
           "url": "https://satriasa.artstation.com/",
           "id": "6b957fa69602ee96",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.314309+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.564644+00:00",
           "resolved_url": "https://satriasa.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1100,7 +1148,7 @@
           "url": "https://samyang.artstation.com/",
           "id": "73f8663301c3471f",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.199756+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.448698+00:00",
           "resolved_url": "https://samyang.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1179,7 +1227,7 @@
           "url": "https://riordan.artstation.com/",
           "id": "06b6de0c14e1e2d9",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:02.085173+00:00",
+          "last_checked_at": "2027-01-01T23:32:47.337385+00:00",
           "resolved_url": "https://riordan.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1330,7 +1378,7 @@
           "url": "https://www.artstation.com/mrcaptain",
           "id": "13e37397dcd73586",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:01.541397+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.949224+00:00",
           "resolved_url": "https://www.artstation.com/mrcaptain",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1469,7 +1517,7 @@
           "url": "https://www.artstation.com/ninesicks",
           "id": "93ab4c9338a7eedf",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:01.426161+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.810282+00:00",
           "resolved_url": "https://www.artstation.com/ninesicks",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1529,7 +1577,7 @@
           "url": "https://mateusz_wisniewski.artstation.com/",
           "id": "6f4719dcb89f11d3",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:01.185218+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.552644+00:00",
           "resolved_url": "https://mateusz_wisniewski.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1610,7 +1658,7 @@
           "url": "https://www.artstation.com/mariusz",
           "id": "936bb3a5ba9068eb",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:01.073018+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.443410+00:00",
           "resolved_url": "https://www.artstation.com/mariusz",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1654,7 +1702,7 @@
           "url": "https://www.artstation.com/mario_wibisono",
           "id": "1260517571477846",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.958565+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.334008+00:00",
           "resolved_url": "https://www.artstation.com/mario_wibisono",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1698,7 +1746,7 @@
           "url": "https://innervalue.artstation.com/",
           "id": "ec4333813799bc87",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.847260+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.189643+00:00",
           "resolved_url": "https://innervalue.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1738,7 +1786,7 @@
           "url": "https://www.artstation.com/mjfetesio",
           "id": "9bfa1845086db410",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:01.300467+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.696237+00:00",
           "resolved_url": "https://www.artstation.com/mjfetesio",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1789,7 +1837,7 @@
           "url": "https://www.twitch.tv/lsv",
           "id": "9c36b3a13040cb13",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:04.383031+00:00",
+          "last_checked_at": "2027-01-01T23:32:49.413077+00:00",
           "resolved_url": "https://www.twitch.tv/lsv",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1827,7 +1875,7 @@
           "url": "https://lizhelart.artstation.com/",
           "id": "27c2542215355004",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.734808+00:00",
+          "last_checked_at": "2027-01-01T23:32:46.027999+00:00",
           "resolved_url": "https://lizhelart.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1871,7 +1919,7 @@
           "url": "https://dopaprime.artstation.com/",
           "id": "6309278ba135097d",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.617021+00:00",
+          "last_checked_at": "2027-01-01T23:32:45.908393+00:00",
           "resolved_url": "https://dopaprime.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1910,7 +1958,7 @@
           "url": "https://lasahido.artstation.com/",
           "id": "f81cc7d641f5d713",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.501275+00:00",
+          "last_checked_at": "2027-01-01T23:32:45.755982+00:00",
           "resolved_url": "https://lasahido.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -1949,7 +1997,7 @@
           "url": "https://k_ptn.artstation.com/",
           "id": "a8d4dca5d86787c9",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.387968+00:00",
+          "last_checked_at": "2027-01-01T23:32:45.629644+00:00",
           "resolved_url": "https://k_ptn.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2015,7 +2063,7 @@
           "url": "https://www.artstation.com/kevin_sidharta",
           "id": "bf798db6840ed944",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.278583+00:00",
+          "last_checked_at": "2027-01-01T23:32:45.474255+00:00",
           "resolved_url": "https://www.artstation.com/kevin_sidharta",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2158,7 +2206,7 @@
           "url": "https://jguilherme08.artstation.com/",
           "id": "a139a80ecc09b443",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.161251+00:00",
+          "last_checked_at": "2027-01-01T23:32:45.312082+00:00",
           "resolved_url": "https://jguilherme08.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2231,7 +2279,7 @@
           "url": "https://jessada.artstation.com/",
           "id": "347f719df76d9bc5",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:00.049367+00:00",
+          "last_checked_at": "2027-01-01T23:32:45.193490+00:00",
           "resolved_url": "https://jessada.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2435,7 +2483,7 @@
           "url": "https://lindnr.artstation.com/",
           "id": "23f278d7050e13b0",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.938753+00:00",
+          "last_checked_at": "2027-01-01T23:32:45.080482+00:00",
           "resolved_url": "https://lindnr.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2519,7 +2567,7 @@
           "url": "https://krotz.artstation.com/",
           "id": "fea91eb02c7098f8",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.825576+00:00",
+          "last_checked_at": "2027-01-01T23:32:44.933711+00:00",
           "resolved_url": "https://krotz.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2566,7 +2614,7 @@
           "url": "https://www.twitch.tv/yellowhat",
           "id": "730413fc26c07ed3",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:21:03.844928+00:00",
+          "last_checked_at": "2027-01-01T23:32:48.930342+00:00",
           "resolved_url": "https://www.twitch.tv/yellowhat",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2653,7 +2701,7 @@
           "url": "https://www.artstation.com/fedemusettiart",
           "id": "c756cbdf24a4560f",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.706954+00:00",
+          "last_checked_at": "2027-01-01T23:32:44.815755+00:00",
           "resolved_url": "https://www.artstation.com/fedemusettiart",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2768,7 +2816,7 @@
           "url": "https://eilenecherie.artstation.com/",
           "id": "e79374ce24665a2e",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.595311+00:00",
+          "last_checked_at": "2027-01-01T23:32:44.662008+00:00",
           "resolved_url": "https://eilenecherie.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2829,7 +2877,7 @@
           "url": "https://savagehenry.artstation.com/",
           "id": "995b69226ce0c049",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.478397+00:00",
+          "last_checked_at": "2027-01-01T23:32:44.533640+00:00",
           "resolved_url": "https://savagehenry.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -2966,7 +3014,7 @@
           "url": "https://arifwijaya.artstation.com/",
           "id": "a2ca589ff5d23589",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.361112+00:00",
+          "last_checked_at": "2027-01-01T23:32:44.405707+00:00",
           "resolved_url": "https://arifwijaya.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -3042,7 +3090,7 @@
           "url": "https://aluisiocsantos.artstation.com/",
           "id": "ac26b661e34084d0",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.240598+00:00",
+          "last_checked_at": "2027-01-01T23:32:44.258915+00:00",
           "resolved_url": "https://aluisiocsantos.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
@@ -3081,7 +3129,7 @@
           "url": "https://alexis-susani.artstation.com/",
           "id": "5d13e225cd5c2a43",
           "recent_items": [],
-          "last_checked_at": "2027-01-01T17:20:59.048976+00:00",
+          "last_checked_at": "2027-01-01T23:32:44.094633+00:00",
           "resolved_url": "https://alexis-susani.artstation.com/",
           "resolved_feed_url": null,
           "resolved_channel_id": null,
