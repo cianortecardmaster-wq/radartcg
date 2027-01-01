@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T21:22:36.077878+00:00",
+  "generated_at": "2027-01-01T06:45:56.732133+00:00",
   "window_days": 7,
   "count": 94,
   "active_count": 38,
-  "content_count": 128,
+  "content_count": 125,
   "content_ready": true,
-  "errors_count": 0,
+  "errors_count": 66,
   "sources": [
     {
       "name": "Nitpicking Nerds",
@@ -86,25 +86,15 @@
           "content_platform": "youtube",
           "author": "Nitpicking Nerds",
           "excerpt": ""
-        },
-        {
-          "id": "88c0588dc06d1cc09cb8",
-          "title": "UR-SPHINX IS DEAD (I KILLED HIM)",
-          "url": "https://www.youtube.com/shorts/lK20VuoViUs",
-          "published_at": "2026-12-24T22:00:22+00:00",
-          "image_url": "https://i1.ytimg.com/vi/lK20VuoViUs/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "Nitpicking Nerds",
-          "excerpt": ""
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:26.741296+00:00",
+      "last_checked_at": "2027-01-01T06:45:47.595238+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCh76d0-ff5eaN68V2OaoghA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA",
       "resolved_channel_id": "UCh76d0-ff5eaN68V2OaoghA",
-      "recent_count": 7,
-      "latest_published_at": "2026-12-31T21:00:33+00:00"
+      "recent_count": 6,
+      "latest_published_at": "2026-12-31T21:00:33+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA"
     },
     {
       "name": "TCG TALK",
@@ -142,12 +132,13 @@
           "excerpt": "Do you think you made the nice list this year...? 👀 Naughty or nice, wishing you Happy Holidays from Legend Story Studios! 🌲"
         }
       ],
-      "last_checked_at": "2026-12-31T21:21:57.207444+00:00",
+      "last_checked_at": "2027-01-01T06:45:17.480215+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
       "recent_count": 2,
-      "latest_published_at": "2026-12-31T20:32:28+00:00"
+      "latest_published_at": "2026-12-31T20:32:28+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw"
     },
     {
       "name": "Funk",
@@ -183,12 +174,13 @@
           "excerpt": "Do you think you made the nice list this year...? 👀 Naughty or nice, wishing you Happy Holidays from Legend Story Studios! 🌲"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:10.587192+00:00",
+      "last_checked_at": "2027-01-01T06:45:28.563035+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
       "recent_count": 2,
-      "latest_published_at": "2026-12-31T20:32:28+00:00"
+      "latest_published_at": "2026-12-31T20:32:28+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw"
     },
     {
       "name": "Formato For Fun",
@@ -225,12 +217,13 @@
           "excerpt": "Do you think you made the nice list this year...? 👀 Naughty or nice, wishing you Happy Holidays from Legend Story Studios! 🌲"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:16.220344+00:00",
+      "last_checked_at": "2027-01-01T06:45:36.996334+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
       "recent_count": 2,
-      "latest_published_at": "2026-12-31T20:32:28+00:00"
+      "latest_published_at": "2026-12-31T20:32:28+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw"
     },
     {
       "name": "Dues of the Golden Sands",
@@ -267,12 +260,13 @@
           "excerpt": "Do you think you made the nice list this year...? 👀 Naughty or nice, wishing you Happy Holidays from Legend Story Studios! 🌲"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:09.732804+00:00",
+      "last_checked_at": "2027-01-01T06:45:26.926170+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
       "recent_count": 2,
-      "latest_published_at": "2026-12-31T20:32:28+00:00"
+      "latest_published_at": "2026-12-31T20:32:28+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw"
     },
     {
       "name": "Dozr",
@@ -311,12 +305,13 @@
           "excerpt": "Do you think you made the nice list this year...? 👀 Naughty or nice, wishing you Happy Holidays from Legend Story Studios! 🌲"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:06.086140+00:00",
+      "last_checked_at": "2027-01-01T06:45:22.063435+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
       "recent_count": 2,
-      "latest_published_at": "2026-12-31T20:32:28+00:00"
+      "latest_published_at": "2026-12-31T20:32:28+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw"
     },
     {
       "name": "Cthulhy TCG",
@@ -353,12 +348,13 @@
           "excerpt": "Do you think you made the nice list this year...? 👀 Naughty or nice, wishing you Happy Holidays from Legend Story Studios! 🌲"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:13.765389+00:00",
+      "last_checked_at": "2027-01-01T06:45:35.097090+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw",
       "resolved_channel_id": "UCQW-Jql3r6YlBxl1JzJmFJw",
       "recent_count": 2,
-      "latest_published_at": "2026-12-31T20:32:28+00:00"
+      "latest_published_at": "2026-12-31T20:32:28+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQW-Jql3r6YlBxl1JzJmFJw"
     },
     {
       "name": "Lupinefiasco / Daily FaB",
@@ -429,12 +425,13 @@
           "excerpt": "Classic Constructed gameplay on Talishar.net. This gameplay was recorded on December 24, 2026. Use Fablazing to check tournament data, hero win rates, winning cards in every matchup, and more! https://fablazing.com/dfg Free Support! Bluesky: https://bsky.app/profile/lupinefiasco.bsky.social Twitch.tv: https://www.twitch.tv/lupinefiasco Paid Support! Codex Jo"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:00.604043+00:00",
+      "last_checked_at": "2027-01-01T06:45:18.422719+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCUn1ebI9uZFSRPAnPVLJgqQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUn1ebI9uZFSRPAnPVLJgqQ",
       "resolved_channel_id": "UCUn1ebI9uZFSRPAnPVLJgqQ",
       "recent_count": 5,
-      "latest_published_at": "2026-12-31T20:30:12+00:00"
+      "latest_published_at": "2026-12-31T20:30:12+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCUn1ebI9uZFSRPAnPVLJgqQ"
     },
     {
       "name": "MaldHound",
@@ -559,25 +556,15 @@
           "content_platform": "youtube",
           "author": "MaldHound",
           "excerpt": ""
-        },
-        {
-          "id": "50a5b1ea8d809047ab2b",
-          "title": "CUSTOM CARD REVIEW",
-          "url": "https://www.youtube.com/watch?v=y_O8EMowzqc",
-          "published_at": "2026-12-24T23:49:32+00:00",
-          "image_url": "https://i2.ytimg.com/vi/y_O8EMowzqc/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "MaldHound",
-          "excerpt": "#mtg #mtgcommunity #mtgcommander"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:27.918444+00:00",
+      "last_checked_at": "2027-01-01T06:45:49.199976+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCZfLLRbcus7Fm0STiCz0AfQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZfLLRbcus7Fm0STiCz0AfQ",
       "resolved_channel_id": "UCZfLLRbcus7Fm0STiCz0AfQ",
-      "recent_count": 11,
-      "latest_published_at": "2026-12-31T20:09:13+00:00"
+      "recent_count": 10,
+      "latest_published_at": "2026-12-31T20:09:13+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZfLLRbcus7Fm0STiCz0AfQ"
     },
     {
       "name": "The Spike Feeders",
@@ -649,12 +636,13 @@
           "excerpt": "Check out Gamegenic's line of OFFICIALLY LICENSED Reality Fracture accessories https://www.gamegenic.com/magic-the-gathering/reality-fracture/ SELL YOUR CARDS to Star City Games and get a 30% store credit bonus! Sell Your Cards: https://bit.ly/sellyourcardstsf?aff=15 SCG Minneapolis: https://scgcon.starcitygames.com/event/scg-con-minneapolis-2027/aff=15 Spik"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:26.916147+00:00",
+      "last_checked_at": "2027-01-01T06:45:47.770217+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCGh7-4mDFssqhu_UpOwRzIA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGh7-4mDFssqhu_UpOwRzIA",
       "resolved_channel_id": "UCGh7-4mDFssqhu_UpOwRzIA",
       "recent_count": 5,
-      "latest_published_at": "2026-12-31T19:38:53+00:00"
+      "latest_published_at": "2026-12-31T19:38:53+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCGh7-4mDFssqhu_UpOwRzIA"
     },
     {
       "name": "NumotTheNummy",
@@ -756,25 +744,15 @@
           "content_platform": "youtube",
           "author": "NumotTheNummy",
           "excerpt": "Thanks for watching! ✅ Subscribe: https://www.youtube.com/c/NumotTheNummyYT?sub_confirmation=1 ☑️ Join the Nummy Sub Club to unlock exclusive perks: https://www.youtube.com/channel/UCLzE7jLdn7dqxK-0OdXeuaw/join ---------------------------------------------------------------- • Twitch: https://www.twitch.tv/numotthenummy • Twitter: https://www.twitter.com/num"
-        },
-        {
-          "id": "8af3e98419267ab2ece3",
-          "title": "OH WE GOING TO HIT IT BIG! | Star Trek Collector Booster Box Open | MTG Arena",
-          "url": "https://www.youtube.com/watch?v=pXnTjvpedDw",
-          "published_at": "2026-12-24T22:00:03+00:00",
-          "image_url": "https://i1.ytimg.com/vi/pXnTjvpedDw/hqdefault.jpg",
-          "kind": "video",
-          "content_platform": "youtube",
-          "author": "NumotTheNummy",
-          "excerpt": "Thanks for watching! ✅ Subscribe: https://www.youtube.com/c/NumotTheNummyYT?sub_confirmation=1 ☑️ Join the Nummy Sub Club to unlock exclusive perks: https://www.youtube.com/channel/UCLzE7jLdn7dqxK-0OdXeuaw/join ---------------------------------------------------------------- • Twitch: https://www.twitch.tv/numotthenummy • Twitter: https://www.twitter.com/num"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:27.470826+00:00",
+      "last_checked_at": "2027-01-01T06:45:48.318381+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCLzE7jLdn7dqxK-0OdXeuaw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLzE7jLdn7dqxK-0OdXeuaw",
       "resolved_channel_id": "UCLzE7jLdn7dqxK-0OdXeuaw",
-      "recent_count": 9,
-      "latest_published_at": "2026-12-31T17:40:01+00:00"
+      "recent_count": 8,
+      "latest_published_at": "2026-12-31T17:40:01+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCLzE7jLdn7dqxK-0OdXeuaw"
     },
     {
       "name": "AggroBlaze96",
@@ -867,12 +845,13 @@
           "excerpt": "Click this to become a MEMBER on YouTube: https://www.youtube.com/channel/UCaAuLET4Gy0CjrWOHuhTE_w/join Join the Discord - https://discord.gg/pm9SUCHSCf Codex Journal - https://codexjournals.com/aggroblaze96 Use code AggroBlaze96 to save 10% at checkout! Metafy - https://metafy.gg/@aggroblaze96 Fablazing - https://fablazing.com/breakpoints AGE Events - https"
         }
       ],
-      "last_checked_at": "2026-12-31T21:21:59.471293+00:00",
+      "last_checked_at": "2027-01-01T06:45:18.180172+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCaAuLET4Gy0CjrWOHuhTE_w",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaAuLET4Gy0CjrWOHuhTE_w",
       "resolved_channel_id": "UCaAuLET4Gy0CjrWOHuhTE_w",
       "recent_count": 7,
-      "latest_published_at": "2026-12-31T17:00:04+00:00"
+      "latest_published_at": "2026-12-31T17:00:04+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaAuLET4Gy0CjrWOHuhTE_w"
     },
     {
       "name": "Fresh and Buds",
@@ -899,7 +878,7 @@
           "excerpt": "Buds! It's time for the Freshies! Did your favorite cards win? Like, comment, and subscribe! FRESH JUICE: An Indie Game Podcast: https://www.youtube.com/@FreshJuicePod Queer Competitor's League: https://bsky.app/profile/ellybird.bsky.social/post/3mo2eciij2c2s Find Elly: https://bsky.app/profile/ellybird.bsky.social Tommy's Linktree: linktr.ee/freshbudspod"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:17.527094+00:00",
+      "last_checked_at": "2027-01-01T06:45:38.393438+00:00",
       "resolved_url": "https://podcasts.apple.com/us/podcast/fresh-and-buds/id1586034048",
       "resolved_feed_url": "https://anchor.fm/s/687e1bbc/podcast/rss",
       "resolved_channel_id": null,
@@ -977,12 +956,13 @@
           "excerpt": "Nadu, Winged Wisdom—a 40-cent rare—is one of the worst design mistakes in Magic: The Gathering history, banned in five sanctioned formats and even becoming the first card ever banned in $30 Value Vintage. Paired with zero-mana targeters like Shuko and Nomads en-Kor, this broken Bird Wizard just received its second points increase in Canadian Highlander's win"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:24.802783+00:00",
+      "last_checked_at": "2027-01-01T06:45:44.756079+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC7-hR5EfgpM6oHfiGDkxfMA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA",
       "resolved_channel_id": "UC7-hR5EfgpM6oHfiGDkxfMA",
       "recent_count": 5,
-      "latest_published_at": "2026-12-31T16:39:03+00:00"
+      "latest_published_at": "2026-12-31T16:39:03+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA"
     },
     {
       "name": "Sloopdoop",
@@ -1020,12 +1000,13 @@
           "excerpt": "Support me on Patreon: https://www.patreon.com/Sloopdoop BuytheSameToken: https://buythesametoken.com/?sca_ref=10901495.ZM85Uc2lehGqrKg Code: SLOOPDOOP-5 for 5% off! Codex Journals: https://codexjournals.com?bg_ref=dsMXjSwFBY Code: sloodoop for 10% off: Want your own FaB Dice? Use Code \"sloop\" at checkout for 10% off: https://www.thaicards.shop/ Join the Dis"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:10.056498+00:00",
+      "last_checked_at": "2027-01-01T06:45:27.439195+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCVM_MGFx-XJhOQHcGzzq2ZA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVM_MGFx-XJhOQHcGzzq2ZA",
       "resolved_channel_id": "UCVM_MGFx-XJhOQHcGzzq2ZA",
       "recent_count": 2,
-      "latest_published_at": "2026-12-31T16:30:04+00:00"
+      "latest_published_at": "2026-12-31T16:30:04+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCVM_MGFx-XJhOQHcGzzq2ZA"
     },
     {
       "name": "CovertGoBlue",
@@ -1118,12 +1099,13 @@
           "excerpt": "Orzhov Lifegain for the color challenge. CGB Dragon Shield Sleeves are here - https://www.dragonshield.com/en-us/p/covertgoblue-sleeves-brushed-art-sleeves-standard-size/AT-18070 CoolStuffInc.com Promo Code CGB5 - https://www.coolstuffinc.com/cgb Dragon Shield Coupon Code CGB5 - https://dragonshield.com/?ref=CGB Decklist - https://moxfield.com/decks/xj_4s65i"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:27.077673+00:00",
+      "last_checked_at": "2027-01-01T06:45:47.962243+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC-UZjHl2kZ-6XKBLgbFgGAQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-UZjHl2kZ-6XKBLgbFgGAQ",
       "resolved_channel_id": "UC-UZjHl2kZ-6XKBLgbFgGAQ",
       "recent_count": 7,
-      "latest_published_at": "2026-12-31T16:00:09+00:00"
+      "latest_published_at": "2026-12-31T16:00:09+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC-UZjHl2kZ-6XKBLgbFgGAQ"
     },
     {
       "name": "MTGGoldfish",
@@ -1206,12 +1188,13 @@
           "excerpt": "As we wrap up 2026 I've been feeling nostalgic. I've played literal thousands of games of Magic this year, so today we're going to look back on the whackiest, funniest and best! Need some Magic cards? https://www.cardkingdom.com/mtggoldfish #MTG #Magicthegathering"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:24.919376+00:00",
+      "last_checked_at": "2027-01-01T06:45:44.932992+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCZAZTSd0xnor7hJFmINIBIw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw",
       "resolved_channel_id": "UCZAZTSd0xnor7hJFmINIBIw",
       "recent_count": 6,
-      "latest_published_at": "2026-12-31T16:00:06+00:00"
+      "latest_published_at": "2026-12-31T16:00:06+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw"
     },
     {
       "name": "Rhystic Studies",
@@ -1239,12 +1222,13 @@
           "excerpt": "There were somewhere between 2,000 and 9,000ish Magic cards made this year, depending on who and how you ask. 🎥 Sponsors: Card Kingdom: https://www.cardkingdom.com/studies BASILISK: https://basilisk.gg Foil Armor (code STUDIES for 15% off): https://www.foilarmor.com 📎 Connect: Become a Patron: http://www.patreon.com/rhysticstudies Website: https://www.rhysti"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:26.217231+00:00",
+      "last_checked_at": "2027-01-01T06:45:46.983862+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC8e0Sg8TmRRFJytjEGhmVTg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg",
       "resolved_channel_id": "UC8e0Sg8TmRRFJytjEGhmVTg",
       "recent_count": 1,
-      "latest_published_at": "2026-12-31T15:37:17+00:00"
+      "latest_published_at": "2026-12-31T15:37:17+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg"
     },
     {
       "name": "Play to Win",
@@ -1359,12 +1343,13 @@
           "excerpt": "We're taking a look back on nostalgic cards we used to play in cEDH and figure out why we don't play them anymore ALL THE CARDS WE DISCUSS - https://moxfield.com/decks/66gH7ucSG0uHJmUZnJblrg PATREON - https://www.patreon.com/playtowin DRAGONSHIELD AFFILIATE LINK - https://dragonshield.com/?ref=playtowin Use this code for 5% off!: playtowin5 MERCH - https://w"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:25.607473+00:00",
+      "last_checked_at": "2027-01-01T06:45:46.197340+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC7339iJMCETmek3jdx9LOkg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7339iJMCETmek3jdx9LOkg",
       "resolved_channel_id": "UC7339iJMCETmek3jdx9LOkg",
       "recent_count": 9,
-      "latest_published_at": "2026-12-31T15:00:23+00:00"
+      "latest_published_at": "2026-12-31T15:00:23+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC7339iJMCETmek3jdx9LOkg"
     },
     {
       "name": "Thistle Tavern",
@@ -1412,12 +1397,13 @@
           "excerpt": "Merry Christmas everypony! 🎁🎄 Pinkie Pie, Rainbow Dash, then a gorgeous Twilight Sparkle full art to finish 💜 My Little Pony Card Game, Fantasy Wonderland. What did you open this Christmas? 👇 Follow for pack rips, TCG reveals, reviews and unboxings every week 🔥 Subscribe so you never miss a hit! #mlptcg #mylittlepony #mlp #kayou #mlpcards #mlpchasecards #chr"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:15.118339+00:00",
+      "last_checked_at": "2027-01-01T06:45:36.165254+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC2B7t-qyrRDr296rr4MMbJQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2B7t-qyrRDr296rr4MMbJQ",
       "resolved_channel_id": "UC2B7t-qyrRDr296rr4MMbJQ",
       "recent_count": 3,
-      "latest_published_at": "2026-12-31T12:00:17+00:00"
+      "latest_published_at": "2026-12-31T12:00:17+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC2B7t-qyrRDr296rr4MMbJQ"
     },
     {
       "name": "The Command Zone",
@@ -1467,12 +1453,13 @@
           "excerpt": "Why is Teferi's Reproach so much worse than Teferi's Protection? Why play a card that protects your opponents? #commander #magicthegathering #gameknights"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:25.034072+00:00",
+      "last_checked_at": "2027-01-01T06:45:45.106216+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCLsiaNUb42gRAP7ewbJ0ecQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ",
       "resolved_channel_id": "UCLsiaNUb42gRAP7ewbJ0ecQ",
       "recent_count": 3,
-      "latest_published_at": "2026-12-30T19:00:01+00:00"
+      "latest_published_at": "2026-12-30T19:00:01+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ"
     },
     {
       "name": "Elder Dragon Hijinks",
@@ -1521,12 +1508,13 @@
           "excerpt": "Magic: the Gathering Star Trek is available now! https://magic.wizards.com/en/products/star-trek See the full decklist: https://moxfield.com/decks/PaihAQYuIHKi6yftUXAMzA Watch it in action: https://youtu.be/l5bJy5c9-_c?si=kygvsRvxt5UXhNZn Thank you to Wizards of the Coast for sponsoring this video."
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:26.041111+00:00",
+      "last_checked_at": "2027-01-01T06:45:46.743919+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCW8G9RUYzzepznBq5Cn_3Bg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCW8G9RUYzzepznBq5Cn_3Bg",
       "resolved_channel_id": "UCW8G9RUYzzepznBq5Cn_3Bg",
       "recent_count": 3,
-      "latest_published_at": "2026-12-30T17:00:08+00:00"
+      "latest_published_at": "2026-12-30T17:00:08+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCW8G9RUYzzepznBq5Cn_3Bg"
     },
     {
       "name": "Commander at Home",
@@ -1553,12 +1541,13 @@
           "excerpt": "Come see us at MagicCon Detroit! Thanks to Gamegenic for sponsoring the show! Get the best TCG accessories in the business at https://www.gamegenic.com/ Visit our sponsor Manapool! https://manapool.com/?ref=cah Support us on Patreon! https://patreon.com/CommanderAtHome - you can join our Discord community, get early access to every episode, as well as other "
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:25.924293+00:00",
+      "last_checked_at": "2027-01-01T06:45:46.565676+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCK05AM3Ed_ckARsrWdQhzig",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK05AM3Ed_ckARsrWdQhzig",
       "resolved_channel_id": "UCK05AM3Ed_ckARsrWdQhzig",
       "recent_count": 1,
-      "latest_published_at": "2026-12-30T16:28:10+00:00"
+      "latest_published_at": "2026-12-30T16:28:10+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK05AM3Ed_ckARsrWdQhzig"
     },
     {
       "name": "Cardmarket Magic",
@@ -1608,12 +1597,13 @@
           "excerpt": "_______________________________ ➥ Buy and Sell your Magic: the Gathering cards: 🛒 https://www.cmkt.co/v ！Opinions expressed in this video are those of the video creator and not necessarily Cardmarket."
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:25.495806+00:00",
+      "last_checked_at": "2027-01-01T06:45:46.022873+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCwatLpmoIeoL9egqVW2Cxbw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwatLpmoIeoL9egqVW2Cxbw",
       "resolved_channel_id": "UCwatLpmoIeoL9egqVW2Cxbw",
       "recent_count": 3,
-      "latest_published_at": "2026-12-30T15:00:32+00:00"
+      "latest_published_at": "2026-12-30T15:00:32+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCwatLpmoIeoL9egqVW2Cxbw"
     },
     {
       "name": "Dice Commando",
@@ -1652,12 +1642,13 @@
           "excerpt": "Flesh and Blood's World Tour came to Portland, Oregon, featuring Silver Age all weekend to close out the final calling of 2026. Official Event Deck Lists: https://fabtcg.com/decklists/ ZeniPlays FaB's channel: https://www.youtube.com/@UCAaIvrQcetDQ-v0Eiv46W9A Sealed product source Gongaii Games. Use Code COMMANDO10 at checkout for 10% off your purchase @ www"
         }
       ],
-      "last_checked_at": "2026-12-31T21:21:58.339995+00:00",
+      "last_checked_at": "2027-01-01T06:45:17.656661+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCgclEXaTMqVFktXfEU0KCQw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgclEXaTMqVFktXfEU0KCQw",
       "resolved_channel_id": "UCgclEXaTMqVFktXfEU0KCQw",
       "recent_count": 2,
-      "latest_published_at": "2026-12-30T12:15:20+00:00"
+      "latest_published_at": "2026-12-30T12:15:20+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCgclEXaTMqVFktXfEU0KCQw"
     },
     {
       "name": "playset-seho",
@@ -1706,12 +1697,13 @@
           "excerpt": "🔥 if you want to thank / support me: http://www.patreon.com/playset_seho 🛒 here is my main inventory for sale: FaB single-cards on cardmarket: https://www.cardmarket.com/en/FleshAndBlood/Users/seho ----------------------------------------------------------------------------------------------------------------------------------------------------- #fabtcg #fle"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:14.029185+00:00",
+      "last_checked_at": "2027-01-01T06:45:35.452257+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCxQNxoQVvBWzOq_AsepzPzA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxQNxoQVvBWzOq_AsepzPzA",
       "resolved_channel_id": "UCxQNxoQVvBWzOq_AsepzPzA",
       "recent_count": 3,
-      "latest_published_at": "2026-12-30T10:30:17+00:00"
+      "latest_published_at": "2026-12-30T10:30:17+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCxQNxoQVvBWzOq_AsepzPzA"
     },
     {
       "name": "TCGTed",
@@ -1771,12 +1763,13 @@
           "excerpt": "Check out the Market Minute on this channel for more market insights! Top5 Generic Majestics over the last 7 Days! Fyendal's Collection. For the first month free use code TCGTed"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:04.267157+00:00",
+      "last_checked_at": "2027-01-01T06:45:21.330228+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCOdxqo7yrE5CKVFHKHCnPsA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOdxqo7yrE5CKVFHKHCnPsA",
       "resolved_channel_id": "UCOdxqo7yrE5CKVFHKHCnPsA",
       "recent_count": 4,
-      "latest_published_at": "2026-12-30T04:17:44+00:00"
+      "latest_published_at": "2026-12-30T04:17:44+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCOdxqo7yrE5CKVFHKHCnPsA"
     },
     {
       "name": "The World of Rathe",
@@ -1848,12 +1841,13 @@
           "excerpt": "#florian #fabtcg #fleshandbloodtcg #fabtcg #fleshandbloodtcg #lss #florian #thehunted #newplayers #fleshandbloodtcg #fleshandbloodtcg #deckprofile #thehunted #lss # #mtg #highseas #assassin #runeblade #gurdian #fabgurdian #newplayers #budget #budgetplayer #SuperSlam #cindra #malice #Viserai #levia #DRmortimer #budget #budgetdeck #drmortimer #market #fabmarke"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:03.160009+00:00",
+      "last_checked_at": "2027-01-01T06:45:21.049627+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC8tEld_YXspUwbe7UWiuwtg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8tEld_YXspUwbe7UWiuwtg",
       "resolved_channel_id": "UC8tEld_YXspUwbe7UWiuwtg",
       "recent_count": 5,
-      "latest_published_at": "2026-12-29T18:36:11+00:00"
+      "latest_published_at": "2026-12-29T18:36:11+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8tEld_YXspUwbe7UWiuwtg"
     },
     {
       "name": "LoadingReadyRun MTG",
@@ -1903,12 +1897,13 @@
           "excerpt": "Twitch Streams: https://www.twitch.tv/loadingreadyrun Support LRR: http://patreon.com/loadingreadyrun Merch: https://store.loadingreadyrun.com/ Check out some of the crews home streams: http://twitch.tv/team/loadingreadyrun Youtube Channels: LRRTT: https://www.youtube.com/LRRTT LRRVG: https://www.youtube.com/LRRVG LRRMTG: https://www.youtube.com/LRRMTG LRR S"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:25.382296+00:00",
+      "last_checked_at": "2027-01-01T06:45:45.846750+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCwjN2uVdL9A0i3gaIHKFzuA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwjN2uVdL9A0i3gaIHKFzuA",
       "resolved_channel_id": "UCwjN2uVdL9A0i3gaIHKFzuA",
       "recent_count": 3,
-      "latest_published_at": "2026-12-29T17:00:05+00:00"
+      "latest_published_at": "2026-12-29T17:00:05+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCwjN2uVdL9A0i3gaIHKFzuA"
     },
     {
       "name": "DMArmada",
@@ -1947,12 +1942,13 @@
           "excerpt": ""
         }
       ],
-      "last_checked_at": "2026-12-31T21:21:56.026510+00:00",
+      "last_checked_at": "2027-01-01T06:45:17.303508+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCLYtjHT4lwcN8-e5Fh9Rigg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLYtjHT4lwcN8-e5Fh9Rigg",
       "resolved_channel_id": "UCLYtjHT4lwcN8-e5Fh9Rigg",
       "recent_count": 2,
-      "latest_published_at": "2026-12-29T15:54:55+00:00"
+      "latest_published_at": "2026-12-29T15:54:55+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCLYtjHT4lwcN8-e5Fh9Rigg"
     },
     {
       "name": "Kloo TCG",
@@ -1980,12 +1976,13 @@
           "excerpt": "#fabtcg #FleshandBloodTCG #FleshandBlood Looking for FaB Singles in Australia Why Not Check Out Jene's FAB Sales: https://www.facebook.com/groups/1392175722646030/ Due for some new clothes? And feel like supporting me why not check out INTO THE AM using this link https://intotheam.com/kloo-d-in for some cool apparel. Oblivion, damnation and carnage await Rat"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:02.037233+00:00",
+      "last_checked_at": "2027-01-01T06:45:20.170926+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCaLIcHPzIDEP6BYFtTCPVpA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaLIcHPzIDEP6BYFtTCPVpA",
       "resolved_channel_id": "UCaLIcHPzIDEP6BYFtTCPVpA",
       "recent_count": 1,
-      "latest_published_at": "2026-12-29T11:45:31+00:00"
+      "latest_published_at": "2026-12-29T11:45:31+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaLIcHPzIDEP6BYFtTCPVpA"
     },
     {
       "name": "AshenWingzTCG",
@@ -2012,12 +2009,13 @@
           "excerpt": "Channel Members get member only videos as well as a place in my heart! Thank you for supporting the channel and being such a wonderful member of this community! Join this channel to get access to perks: https://www.youtube.com/channel/UC663r9Jbqwv6ftJNZDdVVUg/join Decklist: https://fabrary.net/decks/01MAAHVKJ2HCPDV8N495GK0F1V Austin's Metafy Guide: Coming So"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:05.725018+00:00",
+      "last_checked_at": "2027-01-01T06:45:21.822337+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC663r9Jbqwv6ftJNZDdVVUg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC663r9Jbqwv6ftJNZDdVVUg",
       "resolved_channel_id": "UC663r9Jbqwv6ftJNZDdVVUg",
       "recent_count": 1,
-      "latest_published_at": "2026-12-28T18:14:15+00:00"
+      "latest_published_at": "2026-12-28T18:14:15+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC663r9Jbqwv6ftJNZDdVVUg"
     },
     {
       "name": "On the Bauble",
@@ -2043,7 +2041,7 @@
           "excerpt": "We talk about the last calling of 2026 and the last silver age calling."
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:17.105857+00:00",
+      "last_checked_at": "2027-01-01T06:45:38.019954+00:00",
       "resolved_url": "https://podcasts.apple.com/br/podcast/on-the-bauble-flesh-and-blood-podcast/id1663413943",
       "resolved_feed_url": "https://anchor.fm/s/ab8af2f4/podcast/rss?fbclid=IwAR1pCKA6_wLNWDsn9OmIl4hJbF2W63wl2Hfx9Q2P1WMvP5j8RywI_OHLEDg",
       "resolved_channel_id": null,
@@ -2075,12 +2073,13 @@
           "excerpt": "Pankaj Bhojwani joins the show!! A star in the competitive scene and in the broadcasting booth, Pankaj makes his long awaited appearance on Three Floating. We're closing out 2026 with a return to High Seas in this CC showdown, thank you for another great year floating alongside us!! Support the show directly on Patreon! Patrons get an EXTRA GAMEPLAY episode "
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:04.575274+00:00",
+      "last_checked_at": "2027-01-01T06:45:21.576047+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCxhcm_b7lGovw0yoo7YiB7Q",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxhcm_b7lGovw0yoo7YiB7Q",
       "resolved_channel_id": "UCxhcm_b7lGovw0yoo7YiB7Q",
       "recent_count": 1,
-      "latest_published_at": "2026-12-27T16:30:25+00:00"
+      "latest_published_at": "2026-12-27T16:30:25+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCxhcm_b7lGovw0yoo7YiB7Q"
     },
     {
       "name": "Red Zone Rogue",
@@ -2118,12 +2117,13 @@
           "excerpt": "⚔ My FIRST Asphodel Cantabile Box Opening! ► Grand Archive TCG ⚔ MORE Grand Archive TCG content 👉 https://www.youtube.com/playlist?list=PLhhu3Y6pAmx50pYMD3NNzM11KZoaoHQ5y (づ｡◕‿‿◕｡)づ LINKS BELOW! Support the Channel Directly: 🎴🤘 Join the Rogue's Gallery through Channel Memberships! https://www.youtube.com/channel/UCSl5xtiqtMuSFmO9Gs866ug/join 🎴🍻 RZR merch inc"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:09.845863+00:00",
+      "last_checked_at": "2027-01-01T06:45:27.182154+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCSl5xtiqtMuSFmO9Gs866ug",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSl5xtiqtMuSFmO9Gs866ug",
       "resolved_channel_id": "UCSl5xtiqtMuSFmO9Gs866ug",
       "recent_count": 2,
-      "latest_published_at": "2026-12-27T14:30:04+00:00"
+      "latest_published_at": "2026-12-27T14:30:04+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCSl5xtiqtMuSFmO9Gs866ug"
     },
     {
       "name": "Magic The Noah",
@@ -2150,12 +2150,13 @@
           "excerpt": "guests: @DougDoug @failboat @Slimecicle"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:27.804433+00:00",
+      "last_checked_at": "2027-01-01T06:45:49.021883+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCYqsJbDDngvxb_rbHzHpYGA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYqsJbDDngvxb_rbHzHpYGA",
       "resolved_channel_id": "UCYqsJbDDngvxb_rbHzHpYGA",
       "recent_count": 1,
-      "latest_published_at": "2026-12-26T16:00:33+00:00"
+      "latest_published_at": "2026-12-26T16:00:33+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCYqsJbDDngvxb_rbHzHpYGA"
     },
     {
       "name": "Playing With Power MTG",
@@ -2182,12 +2183,13 @@
           "excerpt": "Greetings Everyone! From all of us here at Playing with Power, happy holidays everyone. Thank you all for another incredible year! You all make magic possible, as you are the gathering. We know, cheesy, but it's true. All this is possible because each week you all join as we.... Merrily March to meet mates and make memories. -Playing with Power 📈 Get 10% off"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:25.768078+00:00",
+      "last_checked_at": "2027-01-01T06:45:46.381242+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCum8N4KUUC0l_NK_mybvilg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCum8N4KUUC0l_NK_mybvilg",
       "resolved_channel_id": "UCum8N4KUUC0l_NK_mybvilg",
       "recent_count": 1,
-      "latest_published_at": "2026-12-25T16:28:19+00:00"
+      "latest_published_at": "2026-12-25T16:28:19+00:00",
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCum8N4KUUC0l_NK_mybvilg"
     },
     {
       "name": "Arsenal Pass",
@@ -2215,7 +2217,7 @@
           "excerpt": "The final episode for 2026! Hayden and Pankaj are answering your questions this week. Join us as our hosts dive into the community questions Mailbag and answer everything related to the future of FAB, level up advice to some curveballs in this one. This Episode is sponsored by Arcane Games & events. Check out all of their content, written by some of the best"
         }
       ],
-      "last_checked_at": "2026-12-31T21:22:16.800316+00:00",
+      "last_checked_at": "2027-01-01T06:45:37.558799+00:00",
       "resolved_url": "https://arsenalpassfab.podbean.com/",
       "resolved_feed_url": "https://feed.podbean.com/arsenalpassfab/feed.xml",
       "resolved_channel_id": null,
@@ -2234,12 +2236,13 @@
       "url": "https://www.youtube.com/results?search_query=Waning+Moon+Gaming+Flesh+and+Blood",
       "id": "9c9565a3061c86d4",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:12.572794+00:00",
+      "last_checked_at": "2027-01-01T06:45:33.025019+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCeBISHA8ntguvqQGL596LyA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeBISHA8ntguvqQGL596LyA",
       "resolved_channel_id": "UCeBISHA8ntguvqQGL596LyA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeBISHA8ntguvqQGL596LyA"
     },
     {
       "name": "Three Vibing",
@@ -2253,7 +2256,7 @@
       "url": "https://www.youtube.com/results?search_query=Three+Vibing+Flesh+and+Blood",
       "id": "cd2c4524bc656a9e",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:24.067325+00:00",
+      "last_checked_at": "2027-01-01T06:45:43.996510+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Three+Vibing+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2273,12 +2276,13 @@
       "url": "https://www.youtube.com/results?search_query=The+Teklo+Foundry+Flesh+and+Blood",
       "id": "b321e2f6ac2485cd",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:00.915508+00:00",
+      "last_checked_at": "2027-01-01T06:45:19.298457+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCPwLCno02HJXdrvsqo1R67g",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPwLCno02HJXdrvsqo1R67g",
       "resolved_channel_id": "UCPwLCno02HJXdrvsqo1R67g",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCPwLCno02HJXdrvsqo1R67g"
     },
     {
       "name": "The Table Pit",
@@ -2292,12 +2296,13 @@
       "url": "https://www.youtube.com/results?search_query=The+Table+Pit+Flesh+and+Blood",
       "id": "77e94a1eeb1e3d80",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:12.800665+00:00",
+      "last_checked_at": "2027-01-01T06:45:33.934517+00:00",
       "resolved_url": "https://www.youtube.com/channel/UChqrar0bo7gt-ZodV8lIxlQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChqrar0bo7gt-ZodV8lIxlQ",
       "resolved_channel_id": "UChqrar0bo7gt-ZodV8lIxlQ",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UChqrar0bo7gt-ZodV8lIxlQ"
     },
     {
       "name": "The Salt Collector",
@@ -2311,12 +2316,13 @@
       "url": "https://www.youtube.com/results?search_query=The+Salt+Collector+Flesh+and+Blood",
       "id": "369b0eb8a9f91571",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:14.837946+00:00",
+      "last_checked_at": "2027-01-01T06:45:35.986340+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCTmZO6ueflNWoRmHwMG6jtA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTmZO6ueflNWoRmHwMG6jtA",
       "resolved_channel_id": "UCTmZO6ueflNWoRmHwMG6jtA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCTmZO6ueflNWoRmHwMG6jtA"
     },
     {
       "name": "The Dive Down",
@@ -2331,7 +2337,7 @@
       "url": "https://www.youtube.com/results?search_query=The+Dive+Down+MTG+Podcast",
       "id": "dd592b7502ab6b9a",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:34.661496+00:00",
+      "last_checked_at": "2027-01-01T06:45:55.394037+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=The+Dive+Down+MTG+Podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2351,7 +2357,7 @@
       "url": "https://www.youtube.com/results?search_query=Command+Zone+Podcast",
       "id": "a7db3077224be2ad",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:31.943034+00:00",
+      "last_checked_at": "2027-01-01T06:45:52.700615+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Command+Zone+Podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2372,12 +2378,13 @@
       "url": "https://www.youtube.com/results?search_query=Spice8Rack+Magic",
       "id": "0e6dd713c898888c",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:26.333139+00:00",
+      "last_checked_at": "2027-01-01T06:45:47.239158+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCDJACu5LRKWE7sqagICB-ew",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDJACu5LRKWE7sqagICB-ew",
       "resolved_channel_id": "UCDJACu5LRKWE7sqagICB-ew",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCDJACu5LRKWE7sqagICB-ew"
     },
     {
       "name": "Spark of Genius",
@@ -2393,12 +2400,13 @@
       "url": "https://www.youtube.com/results?search_query=Spark+of+Genius+Flesh+and+Blood",
       "id": "4829be30276802d7",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:10.708385+00:00",
+      "last_checked_at": "2027-01-01T06:45:29.443682+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCsNvmmC9F9Y2gsMlvYJwqbA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsNvmmC9F9Y2gsMlvYJwqbA",
       "resolved_channel_id": "UCsNvmmC9F9Y2gsMlvYJwqbA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsNvmmC9F9Y2gsMlvYJwqbA"
     },
     {
       "name": "Sin FABTCG",
@@ -2413,12 +2421,13 @@
       "url": "https://www.youtube.com/results?search_query=Sin+FABTCG",
       "id": "cf9e8d0629e54a58",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:11.611820+00:00",
+      "last_checked_at": "2027-01-01T06:45:31.083643+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCsqDsv0b88rC-ObBTEjf0MQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsqDsv0b88rC-ObBTEjf0MQ",
       "resolved_channel_id": "UCsqDsv0b88rC-ObBTEjf0MQ",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsqDsv0b88rC-ObBTEjf0MQ"
     },
     {
       "name": "Savage Lands News",
@@ -2432,12 +2441,13 @@
       "url": "https://www.youtube.com/results?search_query=Savage+Lands+News+Flesh+and+Blood",
       "id": "3c3bbd72067de19b",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:13.283693+00:00",
+      "last_checked_at": "2027-01-01T06:45:34.356676+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCI5yJdQ4y8r_3J9JCiyHIzQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI5yJdQ4y8r_3J9JCiyHIzQ",
       "resolved_channel_id": "UCI5yJdQ4y8r_3J9JCiyHIzQ",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCI5yJdQ4y8r_3J9JCiyHIzQ"
     },
     {
       "name": "SNEEP",
@@ -2452,12 +2462,13 @@
       "url": "https://www.youtube.com/results?search_query=SNEEP+Flesh+and+Blood+TCG",
       "id": "9bded0b76a55939b",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:07.742751+00:00",
+      "last_checked_at": "2027-01-01T06:45:24.048746+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQgm4yHm46rSKn1J7tByovA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQgm4yHm46rSKn1J7tByovA",
       "resolved_channel_id": "UCQgm4yHm46rSKn1J7tByovA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQgm4yHm46rSKn1J7tByovA"
     },
     {
       "name": "SNEEP",
@@ -2472,7 +2483,7 @@
       "url": "https://www.twitch.tv/search?term=SNEEP%20Flesh%20and%20Blood",
       "id": "e1f39fd711f7471d",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:16.644436+00:00",
+      "last_checked_at": "2027-01-01T06:45:37.429606+00:00",
       "resolved_url": "https://www.twitch.tv/sneep",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2492,7 +2503,7 @@
       "url": "https://tcgrunaways.podbean.com/",
       "id": "f4033e0fb136d1f9",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:17.326669+00:00",
+      "last_checked_at": "2027-01-01T06:45:38.207229+00:00",
       "resolved_url": "https://tcgrunaways.podbean.com/",
       "resolved_feed_url": "https://feed.podbean.com/tcgrunaways/feed.xml",
       "resolved_channel_id": null,
@@ -2511,12 +2522,13 @@
       "url": "https://www.youtube.com/results?search_query=Rage+of+Blasmophet",
       "id": "0de1c221803b2f3d",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:08.555710+00:00",
+      "last_checked_at": "2027-01-01T06:45:26.049623+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCQ4luVroq2RQiO608p1n__A",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQ4luVroq2RQiO608p1n__A",
       "resolved_channel_id": "UCQ4luVroq2RQiO608p1n__A",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQ4luVroq2RQiO608p1n__A"
     },
     {
       "name": "Push the Point",
@@ -2531,12 +2543,13 @@
       "url": "https://www.youtube.com/results?search_query=Push+the+Point+Flesh+and+Blood",
       "id": "7ae6e4e6ffe728d6",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:10.414086+00:00",
+      "last_checked_at": "2027-01-01T06:45:28.314383+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCdOadfDBXY_vEK7hVaZIi_w",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdOadfDBXY_vEK7hVaZIi_w",
       "resolved_channel_id": "UCdOadfDBXY_vEK7hVaZIi_w",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCdOadfDBXY_vEK7hVaZIi_w"
     },
     {
       "name": "PleasantKenobi",
@@ -2552,12 +2565,13 @@
       "url": "https://www.youtube.com/results?search_query=PleasantKenobi+MTG",
       "id": "22cd150f8aa4f04d",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:26.508689+00:00",
+      "last_checked_at": "2027-01-01T06:45:47.414458+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC_b074DeDtbHukufPf2O1kw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_b074DeDtbHukufPf2O1kw",
       "resolved_channel_id": "UC_b074DeDtbHukufPf2O1kw",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_b074DeDtbHukufPf2O1kw"
     },
     {
       "name": "Pitch It To Me",
@@ -2573,7 +2587,7 @@
       "url": "https://podcasts.apple.com/us/podcast/pitch-it-to-me-podcast/id1695399192",
       "id": "8e7554f55b6afa69",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:18.901570+00:00",
+      "last_checked_at": "2027-01-01T06:45:39.371522+00:00",
       "resolved_url": "https://podcasts.apple.com/us/podcast/pitch-it-to-me-podcast/id1695399192",
       "resolved_feed_url": "https://anchor.fm/s/e4fc19b4/podcast/rss",
       "resolved_channel_id": null,
@@ -2593,12 +2607,13 @@
       "url": "https://www.youtube.com/results?search_query=Pheano+Flesh+and+Blood",
       "id": "dd31a32586c1eda8",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:07.404499+00:00",
+      "last_checked_at": "2027-01-01T06:45:23.177231+00:00",
       "resolved_url": "https://www.youtube.com/channel/UClovSsTxY7VX2p7_6WaJhUA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClovSsTxY7VX2p7_6WaJhUA",
       "resolved_channel_id": "UClovSsTxY7VX2p7_6WaJhUA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UClovSsTxY7VX2p7_6WaJhUA"
     },
     {
       "name": "Pheano",
@@ -2613,7 +2628,7 @@
       "url": "https://www.twitch.tv/search?term=Pheano%20Flesh%20and%20Blood",
       "id": "873314309f24f42c",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:16.494050+00:00",
+      "last_checked_at": "2027-01-01T06:45:37.304818+00:00",
       "resolved_url": "https://www.twitch.tv/pheano",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2634,7 +2649,7 @@
       "url": "https://www.twitch.tv/search?term=NumotTheNummy",
       "id": "a05c1205abd181d3",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:28.322159+00:00",
+      "last_checked_at": "2027-01-01T06:45:49.633721+00:00",
       "resolved_url": "https://www.twitch.tv/numotthenummy",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2654,12 +2669,13 @@
       "url": "https://www.youtube.com/results?search_query=Man+Sant+Flesh+and+Blood",
       "id": "82be4e333da80b24",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:07.913305+00:00",
+      "last_checked_at": "2027-01-01T06:45:24.917415+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCW-mPwR8EnaclCDXp2HI8hQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCW-mPwR8EnaclCDXp2HI8hQ",
       "resolved_channel_id": "UCW-mPwR8EnaclCDXp2HI8hQ",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCW-mPwR8EnaclCDXp2HI8hQ"
     },
     {
       "name": "Man Sant",
@@ -2674,7 +2690,7 @@
       "url": "https://www.twitch.tv/search?term=Man%20Sant%20Flesh%20and%20Blood",
       "id": "603367f4b4f35d74",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:16.332873+00:00",
+      "last_checked_at": "2027-01-01T06:45:37.177079+00:00",
       "resolved_url": "https://www.twitch.tv/mansant",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2695,7 +2711,7 @@
       "url": "https://www.twitch.tv/magic",
       "id": "f35fb0f0f3a64fd5",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:28.033102+00:00",
+      "last_checked_at": "2027-01-01T06:45:49.378422+00:00",
       "resolved_url": "https://www.twitch.tv/magic",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2715,12 +2731,13 @@
       "url": "https://www.youtube.com/results?search_query=MTGRemy",
       "id": "5cb2f12576a68c32",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:27.638316+00:00",
+      "last_checked_at": "2027-01-01T06:45:48.835029+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC3YmkUUyVZSnfPzy4smvgXA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3YmkUUyVZSnfPzy4smvgXA",
       "resolved_channel_id": "UC3YmkUUyVZSnfPzy4smvgXA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3YmkUUyVZSnfPzy4smvgXA"
     },
     {
       "name": "MTGGoldfish Podcast",
@@ -2736,7 +2753,7 @@
       "url": "https://www.youtube.com/results?search_query=MTGGoldfish+Podcast",
       "id": "7ecd972721980b54",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:31.129286+00:00",
+      "last_checked_at": "2027-01-01T06:45:51.892529+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=MTGGoldfish+Podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2755,7 +2772,7 @@
       "url": "https://www.youtube.com/results?search_query=M-n-R+Cast+Flesh+and+Blood",
       "id": "057674591dcd7c7f",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:18.161033+00:00",
+      "last_checked_at": "2027-01-01T06:45:38.685086+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=M-n-R+Cast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2775,7 +2792,7 @@
       "url": "https://www.youtube.com/results?search_query=Lucky+Paper+Radio+MTG",
       "id": "ef4092363caba4b2",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:33.968738+00:00",
+      "last_checked_at": "2027-01-01T06:45:54.689233+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Lucky+Paper+Radio+MTG",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2794,12 +2811,13 @@
       "url": "https://www.youtube.com/results?search_query=Loro+Flesh+and+Blood+TCG",
       "id": "d67f07761612bb01",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:08.220949+00:00",
+      "last_checked_at": "2027-01-01T06:45:25.804336+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCV5U06pp0cdzM4JIfSDCCKQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV5U06pp0cdzM4JIfSDCCKQ",
       "resolved_channel_id": "UCV5U06pp0cdzM4JIfSDCCKQ",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCV5U06pp0cdzM4JIfSDCCKQ"
     },
     {
       "name": "Lords of Limited",
@@ -2814,7 +2832,7 @@
       "url": "https://www.youtube.com/results?search_query=Lords+of+Limited+podcast",
       "id": "676551fb82670039",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:29.222799+00:00",
+      "last_checked_at": "2027-01-01T06:45:50.436235+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Lords+of+Limited+podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2834,7 +2852,7 @@
       "url": "https://www.youtube.com/results?search_query=Living+Legends+Podcast+Flesh+and+Blood",
       "id": "56021035d7d0a808",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:23.262732+00:00",
+      "last_checked_at": "2027-01-01T06:45:43.262899+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Living+Legends+Podcast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2854,7 +2872,7 @@
       "url": "https://www.youtube.com/results?search_query=Limited+Resources+podcast+MTG",
       "id": "831471ef31a52aa0",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:28.449582+00:00",
+      "last_checked_at": "2027-01-01T06:45:49.763836+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Limited+Resources+podcast+MTG",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2874,7 +2892,7 @@
       "url": "https://www.youtube.com/results?search_query=Instant+Speed+Flesh+and+Blood+podcast",
       "id": "1b980260c8b6c058",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:20.007286+00:00",
+      "last_checked_at": "2027-01-01T06:45:40.382423+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Instant+Speed+Flesh+and+Blood+podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2893,12 +2911,13 @@
       "url": "https://www.youtube.com/results?search_query=HamMan215+Flesh+and+Blood",
       "id": "f7c20c6196f886c9",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:06.201314+00:00",
+      "last_checked_at": "2027-01-01T06:45:22.311263+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCq_1Ku3spm-mcXlMLmwFKrA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCq_1Ku3spm-mcXlMLmwFKrA",
       "resolved_channel_id": "UCq_1Ku3spm-mcXlMLmwFKrA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCq_1Ku3spm-mcXlMLmwFKrA"
     },
     {
       "name": "Goblin Reserve",
@@ -2912,12 +2931,13 @@
       "url": "https://www.youtube.com/results?search_query=Goblin+Reserve+Flesh+and+Blood",
       "id": "ced4a8eb881d7f0f",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:14.227177+00:00",
+      "last_checked_at": "2027-01-01T06:45:35.635428+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCYfwqXqT8_Uo8aDcdtrAmJw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYfwqXqT8_Uo8aDcdtrAmJw",
       "resolved_channel_id": "UCYfwqXqT8_Uo8aDcdtrAmJw",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCYfwqXqT8_Uo8aDcdtrAmJw"
     },
     {
       "name": "Flesh and Pod",
@@ -2932,7 +2952,7 @@
       "url": "https://www.youtube.com/results?search_query=Flesh+and+Pod+podcast",
       "id": "ef5c03c1b168007c",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:21.615535+00:00",
+      "last_checked_at": "2027-01-01T06:45:41.771480+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Flesh+and+Pod+podcast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -2952,12 +2972,13 @@
       "url": "https://www.youtube.com/results?search_query=Flesh+and+Bloodbrothers",
       "id": "c1261d786b374302",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:13.567489+00:00",
+      "last_checked_at": "2027-01-01T06:45:34.912405+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCcK0Zj_jIZ1O7E26uflO8mA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcK0Zj_jIZ1O7E26uflO8mA",
       "resolved_channel_id": "UCcK0Zj_jIZ1O7E26uflO8mA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCcK0Zj_jIZ1O7E26uflO8mA"
     },
     {
       "name": "Flesh And Bunny",
@@ -2971,12 +2992,13 @@
       "url": "https://www.youtube.com/results?search_query=Flesh+And+Bunny+Flesh+and+Blood",
       "id": "f9d0371fc5b829cb",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:15.617105+00:00",
+      "last_checked_at": "2027-01-01T06:45:36.577594+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC3F0uzAEWE1n_FaAxdvH1sQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3F0uzAEWE1n_FaAxdvH1sQ",
       "resolved_channel_id": "UC3F0uzAEWE1n_FaAxdvH1sQ",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3F0uzAEWE1n_FaAxdvH1sQ"
     },
     {
       "name": "Faithless Brewing",
@@ -2992,7 +3014,7 @@
       "url": "https://www.youtube.com/results?search_query=Faithless+Brewing+MTG",
       "id": "4b61f36c1c12b89d",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:35.372119+00:00",
+      "last_checked_at": "2027-01-01T06:45:56.075225+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Faithless+Brewing+MTG",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3010,12 +3032,13 @@
       "url": "https://www.youtube.com/results?search_query=FaBrika+Flesh+and+Blood",
       "id": "a164d2870c7dcf41",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:12.991611+00:00",
+      "last_checked_at": "2027-01-01T06:45:34.180075+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCGCyBk8JgFWMZNRmun2oqQA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCyBk8JgFWMZNRmun2oqQA",
       "resolved_channel_id": "UCGCyBk8JgFWMZNRmun2oqQA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCGCyBk8JgFWMZNRmun2oqQA"
     },
     {
       "name": "FABLorian",
@@ -3029,12 +3052,13 @@
       "url": "https://www.youtube.com/results?search_query=FABLorian+Flesh+and+Blood",
       "id": "dce893b74ab06e94",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:13.881183+00:00",
+      "last_checked_at": "2027-01-01T06:45:35.273752+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCKyTxXySbcFXQ-CchbXA8LA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKyTxXySbcFXQ-CchbXA8LA",
       "resolved_channel_id": "UCKyTxXySbcFXQ-CchbXA8LA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKyTxXySbcFXQ-CchbXA8LA"
     },
     {
       "name": "FAB Unofficial",
@@ -3050,12 +3074,13 @@
       "url": "https://www.youtube.com/results?search_query=FAB+Unofficial+Flesh+and+Blood",
       "id": "691adddc92d07acf",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:11.929312+00:00",
+      "last_checked_at": "2027-01-01T06:45:31.961114+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCuPR7ZkmJeQTKf3K6Ec0_gQ",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuPR7ZkmJeQTKf3K6Ec0_gQ",
       "resolved_channel_id": "UCuPR7ZkmJeQTKf3K6Ec0_gQ",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCuPR7ZkmJeQTKf3K6Ec0_gQ"
     },
     {
       "name": "EDHRECast",
@@ -3070,7 +3095,7 @@
       "url": "https://www.youtube.com/results?search_query=EDHRECast",
       "id": "61d27419ad5b2a5a",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:33.073318+00:00",
+      "last_checked_at": "2027-01-01T06:45:53.885888+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=EDHRECast",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3091,12 +3116,13 @@
       "url": "https://www.youtube.com/results?search_query=EDHREC+Magic",
       "id": "a94e9601eeb81088",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:25.153096+00:00",
+      "last_checked_at": "2027-01-01T06:45:45.592472+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCApiDwDpn_JpzRGLZKrdr1g",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCApiDwDpn_JpzRGLZKrdr1g",
       "resolved_channel_id": "UCApiDwDpn_JpzRGLZKrdr1g",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCApiDwDpn_JpzRGLZKrdr1g"
     },
     {
       "name": "Drive to Work",
@@ -3111,7 +3137,7 @@
       "url": "https://www.youtube.com/results?search_query=Drive+to+Work+Mark+Rosewater",
       "id": "df9ad76b89bdd102",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:30.192465+00:00",
+      "last_checked_at": "2027-01-01T06:45:51.165907+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Drive+to+Work+Mark+Rosewater",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3131,12 +3157,13 @@
       "url": "https://www.youtube.com/results?search_query=DeadSummer+Art+Flesh+and+Blood+lore",
       "id": "1b3a8bb753003b16",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:15.926530+00:00",
+      "last_checked_at": "2027-01-01T06:45:36.819337+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCedz6mqYeQSzeSVa-3gOFIA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCedz6mqYeQSzeSVa-3gOFIA",
       "resolved_channel_id": "UCedz6mqYeQSzeSVa-3gOFIA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCedz6mqYeQSzeSVa-3gOFIA"
     },
     {
       "name": "Crokeyz",
@@ -3151,12 +3178,13 @@
       "url": "https://www.youtube.com/results?search_query=Crokeyz+MTG",
       "id": "43de6d0fb1b7dc27",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:27.303504+00:00",
+      "last_checked_at": "2027-01-01T06:45:48.143716+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCz3pj4DM9MuRWJ5nCCvBe_g",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCz3pj4DM9MuRWJ5nCCvBe_g",
       "resolved_channel_id": "UCz3pj4DM9MuRWJ5nCCvBe_g",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCz3pj4DM9MuRWJ5nCCvBe_g"
     },
     {
       "name": "Crokeyz",
@@ -3172,7 +3200,7 @@
       "url": "https://www.twitch.tv/search?term=Crokeyz",
       "id": "2faec142f970957f",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:28.167562+00:00",
+      "last_checked_at": "2027-01-01T06:45:49.509116+00:00",
       "resolved_url": "https://www.twitch.tv/crokeyz",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3191,12 +3219,13 @@
       "url": "https://www.youtube.com/results?search_query=Crak+N+FaB+Flesh+and+Blood",
       "id": "a778f9015ac51476",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:15.405674+00:00",
+      "last_checked_at": "2027-01-01T06:45:36.341726+00:00",
       "resolved_url": "https://www.youtube.com/channel/UChJWWcfq-ZtjguzUR9CKSBA",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChJWWcfq-ZtjguzUR9CKSBA",
       "resolved_channel_id": "UChJWWcfq-ZtjguzUR9CKSBA",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UChJWWcfq-ZtjguzUR9CKSBA"
     },
     {
       "name": "Common Language Podcast",
@@ -3211,7 +3240,7 @@
       "url": "https://www.youtube.com/results?search_query=Common+Language+Podcast+Flesh+and+Blood",
       "id": "a464633cf7c7a203",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:20.880107+00:00",
+      "last_checked_at": "2027-01-01T06:45:41.144982+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Common+Language+Podcast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3230,12 +3259,13 @@
       "url": "https://www.youtube.com/results?search_query=Chants+and+Daggers+Flesh+and+Blood",
       "id": "4f60fbed78f883f3",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:12.262725+00:00",
+      "last_checked_at": "2027-01-01T06:45:32.833565+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCBXMKnLM4TLaKlS13En1KFw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBXMKnLM4TLaKlS13En1KFw",
       "resolved_channel_id": "UCBXMKnLM4TLaKlS13En1KFw",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBXMKnLM4TLaKlS13En1KFw"
     },
     {
       "name": "Cardboard & Beyond",
@@ -3250,7 +3280,7 @@
       "url": "https://www.youtube.com/results?search_query=Cardboard+and+Beyond+Flesh+and+Blood",
       "id": "7a3b05d4837a7836",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:22.296506+00:00",
+      "last_checked_at": "2027-01-01T06:45:42.441313+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Cardboard+and+Beyond+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
@@ -3270,12 +3300,13 @@
       "url": "https://www.youtube.com/results?search_query=Card+Advantage+Flesh+and+Blood",
       "id": "bb1a8e905ba6f060",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:10.978721+00:00",
+      "last_checked_at": "2027-01-01T06:45:30.318675+00:00",
       "resolved_url": "https://www.youtube.com/channel/UC8ODNScZNzHs8p5NQXbjTig",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ODNScZNzHs8p5NQXbjTig",
       "resolved_channel_id": "UC8ODNScZNzHs8p5NQXbjTig",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC8ODNScZNzHs8p5NQXbjTig"
     },
     {
       "name": "Bronson",
@@ -3289,12 +3320,13 @@
       "url": "https://www.youtube.com/results?search_query=Bronson+Flesh+and+Blood+TCG",
       "id": "c8b655fb179f8b5d",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:14.511877+00:00",
+      "last_checked_at": "2027-01-01T06:45:35.813546+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCN3LRt9wRyeIC1icFxXHFsw",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN3LRt9wRyeIC1icFxXHFsw",
       "resolved_channel_id": "UCN3LRt9wRyeIC1icFxXHFsw",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCN3LRt9wRyeIC1icFxXHFsw"
     },
     {
       "name": "Block Out Party",
@@ -3308,12 +3340,13 @@
       "url": "https://www.youtube.com/results?search_query=Block+Out+Party+Flesh+and+Blood",
       "id": "31c3007ed38ea2d9",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:11.274689+00:00",
+      "last_checked_at": "2027-01-01T06:45:30.832750+00:00",
       "resolved_url": "https://www.youtube.com/channel/UCeHYxsbE2c6RHeYCDFofWHg",
       "resolved_feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeHYxsbE2c6RHeYCDFofWHg",
       "resolved_channel_id": "UCeHYxsbE2c6RHeYCDFofWHg",
       "recent_count": 0,
-      "latest_published_at": null
+      "latest_published_at": null,
+      "last_error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeHYxsbE2c6RHeYCDFofWHg"
     },
     {
       "name": "Attack Action Podcast",
@@ -3328,7 +3361,7 @@
       "url": "https://www.youtube.com/results?search_query=Attack+Action+Podcast+Flesh+and+Blood",
       "id": "3bb9ba2e3b3c5ea8",
       "recent_items": [],
-      "last_checked_at": "2026-12-31T21:22:19.311815+00:00",
+      "last_checked_at": "2027-01-01T06:45:39.691983+00:00",
       "resolved_url": "https://www.youtube.com/results?search_query=Attack+Action+Podcast+Flesh+and+Blood",
       "resolved_feed_url": null,
       "resolved_channel_id": null,
